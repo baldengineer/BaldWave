@@ -5661,7 +5661,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C116501"
+			(at 134.62 162.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C116501.html"
+			(at 134.62 162.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x16")
 		(at 307.34 88.9 0)
@@ -5826,7 +5844,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C7403711"
+			(at 307.34 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C7403711.html"
+			(at 307.34 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+3V3")
 		(at 53.34 162.56 0)
@@ -5926,7 +5962,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u / 16V"
+		(property "Value" "22u / 25V"
 			(at 94.234 45.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5948,7 +5984,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CR61C226ME15-01.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A226KAHNNNE_C12891.pdf"
 			(at 93.98 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5981,7 +6017,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM31CR61C226ME15L"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 93.98 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5992,7 +6028,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 93.98 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6003,7 +6039,7 @@
 				)
 			)
 		)
-		(property "Octo_Link" "https://octopart.com/search?q=GRM31CR61C226ME15L"
+		(property "Octo_Link" "https://octopart.com/search?q=CL31A226KAHNNNE"
 			(at 93.98 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6028,7 +6064,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C12891"
+			(at 93.98 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C12891.html"
+			(at 93.98 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 345.44 182.88 0)
@@ -6305,7 +6359,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C105588"
+			(at 114.3 162.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C105588.html"
+			(at 114.3 162.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 124.46 43.18 0)
@@ -6328,7 +6400,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u / 16V"
+		(property "Value" "22u / 25V"
 			(at 124.714 45.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6350,7 +6422,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CR61C226ME15-01.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A226KAHNNNE_C12891.pdf"
 			(at 124.46 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6383,7 +6455,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM31CR61C226ME15L"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 124.46 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6394,7 +6466,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 124.46 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6405,7 +6477,7 @@
 				)
 			)
 		)
-		(property "Octo_Link" "https://octopart.com/search?q=GRM31CR61C226ME15L"
+		(property "Octo_Link" "https://octopart.com/search?q=CL31A226KAHNNNE"
 			(at 124.46 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6430,7 +6502,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C12891"
+			(at 124.46 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C12891.html"
+			(at 124.46 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:LED_Small")
 		(at 335.28 177.8 180)
@@ -6475,7 +6565,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.kingbrightusa.com/images/catalog/spec/APH1608SURCK.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
 			(at 335.28 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -6508,7 +6598,7 @@
 				)
 			)
 		)
-		(property "MPN" "APH1608SURCK"
+		(property "MPN" "KT-0603R"
 			(at 335.28 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -6519,7 +6609,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Kingbright"
+		(property "Manufacturer" "Hubei KENTO Elec"
 			(at 335.28 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -6530,7 +6620,7 @@
 				)
 			)
 		)
-		(property "Octo_Link" "https://octopart.com/search?q=APH1608SURCK"
+		(property "Octo_Link" "https://octopart.com/search?q=KT-0603R"
 			(at 335.28 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -6555,7 +6645,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C2286"
+			(at 335.28 177.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C2286.html"
+			(at 335.28 177.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+3V3")
 		(at 111.76 193.04 0)
@@ -7330,7 +7438,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C22548"
+			(at 299.72 177.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C22548.html"
+			(at 299.72 177.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:Crystal_Small")
 		(at 215.9 185.42 0)
@@ -7453,7 +7579,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C276424"
+			(at 215.9 185.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C276424.html"
+			(at 215.9 185.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 149.86 205.74 0)
@@ -7577,7 +7721,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C116501"
+			(at 149.86 205.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C116501.html"
+			(at 149.86 205.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x12")
 		(at 373.38 83.82 0)
@@ -7730,7 +7892,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C7403547"
+			(at 373.38 83.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C7403547.html"
+			(at 373.38 83.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 111.76 195.58 0)
@@ -7853,7 +8033,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C105579"
+			(at 111.76 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C105579.html"
+			(at 111.76 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 279.4 231.14 0)
@@ -8535,7 +8733,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C29018375"
+			(at 172.72 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C29018375.html"
+			(at 172.72 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 96.52 180.34 0)
@@ -8569,7 +8785,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 96.52 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -8580,7 +8796,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H104K080AA"
+		(property "Datasheet" "https://www1.futureelectronics.com/doc/Samsung%20Electro-Mechanics/CL05B104KB54PNC.pdf"
 			(at 96.52 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -8613,7 +8829,7 @@
 				)
 			)
 		)
-		(property "MPN" "C1608X7R1H104K080AA"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 96.52 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -8624,7 +8840,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TDK"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 96.52 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -8635,7 +8851,7 @@
 				)
 			)
 		)
-		(property "Octo_Link" "https://octopart.com/search?q=C1608X7R1H104K080AA"
+		(property "Octo_Link" "https://octopart.com/search?q=CL05B104KB54PNC"
 			(at 96.52 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -8660,7 +8876,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C307331"
+			(at 96.52 180.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C307331.html"
+			(at 96.52 180.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
 		(at 66.04 71.12 0)
@@ -8784,7 +9018,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C88374"
+			(at 66.04 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C88374.html"
+			(at 66.04 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector:Conn_ARM_SWD_TagConnect_TC2030-NL")
 		(at 55.88 172.72 0)
