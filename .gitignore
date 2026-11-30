@@ -1,0 +1,26 @@
+# Local design references and exports
+/design/
+
+# KiCad user settings, lock files, and caches
+*.kicad_prl
+*.kicad_pcb.lck
+*.kicad_sch.lck
+~*.lck
+fp-info-cache
+*-fp-cache
+*.kicad_pcb.viz
+
+# KiCad autosaves and backups
+_autosave-*
+_saved_*
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.sch-bak
+*.pcb-bak
+*-backups/
+
+# Downloaded STEP models (keep project-generated models)
+/kicad/step_models/*.[sS][tT][eE][pP]
+/kicad/step_models/*.[sS][tT][pP]
+!/kicad/step_models/*_clanker.[sS][tT][eE][pP]
+!/kicad/step_models/*_clanker.[sS][tT][pP]

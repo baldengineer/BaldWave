@@ -1,0 +1,52 @@
+# BaldWave
+
+BaldWave is a Feather-format mainboard built around the Silicon Labs **ZGM230SB27HGN3**. The module runs the application and Z-Wave stack. FeatherWings get a dedicated UART, SPI, I²C, six analog inputs and seven digital pins. The USB console uses a separate UART. [Feather specification](https://learn.adafruit.com/adafruit-feather/feather-specification) · [ZGM230S data sheet](https://www.silabs.com/documents/public/data-sheets/zgm230s-datasheet.pdf)
+
+Open the [KiCad project](kicad/BaldWave.kicad_pro) with KiCad 10. Links into `design/` refer to files kept locally outside Git. The [radio and headers](design/BaldWave-schematic.png), [USB interface](design/USB-schematic.png) and [power circuit](design/Power-schematic.png) are also available as images. The [BOM](design/BaldWave-BOM.csv) includes orderable part numbers for 49 components. Its four hole positions and the Tag-Connect pad pattern require no fitted parts. [Module pin-to-pad verification](design/ZGM230S-library.md)
+
+## Feather header assignments
+
+Component side facing you, USB at the top. Pad numbers in parentheses are **ZGM230S package pads**. The four-row offset between the headers is intentional. GPIO uses the board's nominal 3.3 V rail. Fit female or stacking headers on top to receive a FeatherWing with male pins. The BOM's straight male strips suit breadboard mounting with the pins pointing down. [Pinout drawing](design/Feather-pinout.svg) · [Adafruit mechanical reference](https://github.com/adafruit/Adafruit-Feather-M0-Basic-Proto-PCB/blob/master/Adafruit%20Feather%20M0%20Basic%20rev%20C.brd)
+
+| Long header | Module or board function | Short header | Module or board function |
+|---|---|---|---|
+| RST | RESETn (1) |  |  |
+| 3V3 | 3.3 V rail |  |  |
+| AREF | PA00 (12) |  |  |
+| GND | Ground |  |  |
+| A0 | PB00 (11) | BAT | Battery + |
+| A1 | PB01 (10) | EN | Regulator enable |
+| A2 | PB02 (9) | USB | VBUS |
+| A3 | PB03 (8) | D13 | PD05 (28) |
+| A4 | PB04 (7) | D12 | PD04 (29) |
+| A5 | PD02 (31) | D11 | PD03 (30) |
+| SCK | PC01 (35) | D10 | PC00 (34) |
+| MOSI | PC02 (36) | D9 | PC06 (40) |
+| MISO | PC03 (37) | D6 | PC07 (41) |
+| RX | PC04 (38) | D5 | PC08 (42) |
+| TX | PC05 (39) | SCL | PB05 (6) |
+| GND | Ground | SDA | PB06 (5) |
+
+A0 and A1 also expose the two main VDAC outputs. AREF is the external IADC reference input. When firmware selects it, drive it between 1.1 V and the actual analog supply, which follows the board rail. D13 shares the user LED. I²C pull-ups belong on the Wing or external peripheral. The last position on the long header is a second ground. [EFR32ZG23 electrical specifications, IADC table](https://www.silabs.com/documents/public/data-sheets/efr32zg23-datasheet.pdf)
+
+## Power, USB and radio
+
+- **Power** comes from 5 V USB-C or a protected single-cell 4.2 V LiPo with Adafruit JST-PH polarity. The charge target is 100 mA. USB supplies the system while charging, allowing the charger to sense battery current independently of the Wing load. Pull EN low to turn off the regulated board and Wing rail. BAT and USB remain accessible on the header. The LDO output follows the cell below regulation as the battery discharges.
+- **USB current budget.** Use a 5 V source rated for the board, Wing and up to 100 mA of charging together. Charging starts whenever VBUS is present. The circuit does not implement the pre-enumeration and suspend power limits of a legacy USB data port. Use a dedicated charging supply for a depleted battery. [MCP73831 data sheet](https://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf) · [Microchip USB charging guide, table 2-2](https://ww1.microchip.com/downloads/en/AppNotes/AN19.7-Application-Note-DS00002950A.pdf)
+- **First programming** uses a 3.3 V target-referenced SWD probe. PA01 is SWCLK, PA02 is SWDIO and PA03 is SWO. The module ships without a bootloader. A board-specific serial bootloader can use PA08 as module TX, PA09 as module RX and PA05 as an active-low entry button sampled at reset. The Feather RX and TX pins remain available to a Wing. [Silicon Labs module data sheet, §§2 and 5](https://www.silabs.com/documents/public/data-sheets/zgm230s-datasheet.pdf) · [Gecko bootloader configuration](https://docs.silabs.com/mcu-bootloader/3.2.1/bootloader-user-guide-gsdk-4/07-configuring-the-gecko-bootloader)
+- **Radio** uses the module’s matched RFIO pad and a 50 Ω feed to a U.FL jack. Use an external antenna covering the Z-Wave channels of the firmware-selected region. The antenna, cable, enclosure and attached Wing form the RF test configuration. [SiP layout guidance, §7](https://www.silabs.com/documents/public/data-sheets/zgm230s-datasheet.pdf)
+
+## Mechanical reference
+
+With the USB connector on the **left** and the component side up, take the upper-left corner of the 50.80 × 22.86 mm outline as (0, 0), x increasing right and y increasing down.
+
+| Feature | Position in mm |
+|---|---|
+| 16-position row, starting at RST | (6.35, 21.59) then +2.54 in x |
+| 12-position row, starting at BAT | (16.51, 1.27) then +2.54 in x |
+| Four mounting-hole centers | x = 2.54 and 48.26, y = 2.54 and 20.32 |
+| Corner radius | 2.54 |
+| USB centerline | y = 11.43 |
+| JST-PH centerline, opening toward the top edge | x = 10.795 |
+
+The Adafruit reference uses the left battery contact for GND and the right contact for BAT in this view. With the selected KiCad horizontal JST-PH footprint rotated 180°, this corresponds to pad 2 GND and pad 1 BAT. Confirm polarity with a meter at the first power-up. [Adafruit Rev C PCB](https://github.com/adafruit/Adafruit-Feather-M0-Basic-Proto-PCB/blob/master/Adafruit%20Feather%20M0%20Basic%20rev%20C.brd)
