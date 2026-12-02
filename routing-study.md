@@ -1,0 +1,34 @@
+# BaldWave routing study
+
+The study started from the two-layer floorplan at `6f8a1f8`. Each trial started with the previous trial’s routing removed. All 54 footprints stayed on the front. The USB-C receptacle, JST socket, Feather headers, U.FL jack, Tag-Connect footprint and mounting holes kept their positions and rotations.
+
+## Six routing trials
+
+KiCad measured these results after importing each Freerouting session and before adding ground pours. An open is a missing connection reported by KiCad. Copper length is the sum of track centerlines on both layers and excludes via barrels.
+
+| Floorplan | Trial | Opens | Vias | Track length (mm) | Width violations |
+|---|---|---:|---:|---:|---:|
+| Original | A1 | 8 | 98 | 1,052.38 | 0 |
+| Original | A2 | 3 | 90 | 1,172.53 | 0 |
+| Original | A3 | 6 | 84 | 1,145.24 | 0 |
+| Revised | B1 | 6 | 68 | 1,051.80 | 5 |
+| Revised | B2 | 8 | 78 | 996.08 | 3 |
+| Revised | B3 | 6 | 73 | 1,090.38 | 2 |
+
+Every trial had zero copper shorts and zero schematic parity errors. A2 had the fewest opens. B1 used the fewest vias and kept both crystal traces on the front. B2 was shortest but left both SWD signals open. The revised placement reduced via count in every trial. It did not consistently reduce opens.
+
+## Placement decisions
+
+- **RF.** U1 and J5 already had a direct 1.975 mm path. The original runs narrowed part of the feed to 0.2498 mm. A1 and A2 crossed underneath it with bottom-layer signals. The revised runs reserved a 2.35 × 1.10 mm area on the back and held the front trace at 0.35 mm throughout. The target is 50 Ω. The manufacturer’s dielectric thickness and coplanar geometry determine the actual impedance. [ZGM230S data sheet, section 7](https://www.silabs.com/documents/public/data-sheets/zgm230s-datasheet.pdf)
+- **Power.** U2 and its five bypass capacitors C4–C8 moved 2.65 mm toward USB. R7 and R8 moved beside the bridge’s VBUS-sense input, which had remained open in all three original trials. The charger, regulator and their local passives kept their positions.
+- **USB and data.** D1 moved 2.65 mm toward the USB centerline and 0.25 mm toward the receptacle. R4–R6 moved to clear the connector breakout and serve U2. The main USB data paths from the receptacle through D1 to U2 stay on the front. The duplicated D− contact uses two vias. Across the six trials, aggregate D− copper fell from 24.82–26.01 mm to 16.08 mm. These lengths include the receptacle branches and do not measure differential skew.
+
+## Retained board
+
+The cleanup pass routed the adjacent U2 reset and VBUS-sense pins together. It kept the crystal traces on the front at 2.03 and 2.98 mm. VBAT and VSYS are 0.40 mm throughout. VBUS and 3V3 use narrower sections at pin escapes.
+
+Both RF-adjacent module ground pads have a ground via 0.60 mm from the pad center. The two U.FL ground pads each have one 0.80 mm away. KiCad’s saved back-layer fill covers the full length of the feed across a 0.50 mm-wide strip. The front pour clears the U.FL mask opening. J3 pad 4 has a local solid back-layer connection where the thermal relief could only form one spoke.
+
+KiCad reports **one open**, A0 between U1 pad 11 and J3 pad 5. The retained two-layer board has 730 track segments, 91 vias and 1,145.03 mm of track. All ground and power connections are complete. There are zero copper shorts, unassigned tracks, dangling traces, dangling vias, track-width errors or schematic parity differences. No via center falls inside an SMD pad.
+
+The 45 geometric DRC errors match the starting floorplan item for item. They comprise 30 copper-to-edge, five courtyard, four hole-clearance, four pad-clearance and two U.FL solder-mask findings. There are also 155 warnings. The open analog input and existing geometry findings remain visible in KiCad.
