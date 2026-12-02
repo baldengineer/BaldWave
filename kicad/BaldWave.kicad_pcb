@@ -3220,9 +3220,9 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "37158b89-053b-4be2-b7bf-fd61dbd5abe5")
-		(at 124.6 118.5)
+		(at 122.9 117.9 -90)
 		(property "Reference" "R8"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "5094f694-cf71-45f9-9691-8b6873247e66")
@@ -3234,7 +3234,7 @@
 			)
 		)
 		(property "Value" "47.5k"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3247,7 +3247,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0747K5L"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3cecbf91-f34f-4725-ba78-3df076cdaa9b")
@@ -3258,7 +3258,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ae3c5100-f812-48a8-a6e8-d62ef8941eed")
@@ -3269,7 +3269,7 @@
 			)
 		)
 		(property "Group" "USB bridge"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3282,7 +3282,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-0747K5L"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3295,7 +3295,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3308,7 +3308,7 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=RC0603FR-0747K5L"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3321,7 +3321,7 @@
 			)
 		)
 		(property "LCSC" "C137715"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3334,7 +3334,7 @@
 			)
 		)
 		(property "lcsc_link" "https://www.lcsc.com/product-detail/C137715.html"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3358,16 +3358,6 @@
 		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.254724 -0.522499)
-			(end 0.254724 -0.522499)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "24bb1ae2-4567-4c41-868c-1717d8025501")
-		)
-		(fp_line
 			(start -0.254724 0.5225)
 			(end 0.254724 0.5225)
 			(stroke
@@ -3376,6 +3366,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "f9a0479a-3093-415d-955a-9c34eef24620")
+		)
+		(fp_line
+			(start -0.254724 -0.522499)
+			(end 0.254724 -0.522499)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "24bb1ae2-4567-4c41-868c-1717d8025501")
 		)
 		(fp_rect
 			(start -1.65 -0.73)
@@ -3400,7 +3400,7 @@
 			(uuid "2f317785-36e7-4e9f-aa85-26d44ce15daa")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "ce23940b-f60d-4cf3-a107-f58df9410e84")
@@ -3412,7 +3412,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.9125 0)
+			(at -0.9125 0 270)
 			(size 0.975 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -3421,7 +3421,7 @@
 			(uuid "5b8c5a03-c940-4d8a-a1de-a9b31935e28c")
 		)
 		(pad "2" smd roundrect
-			(at 0.9125 0)
+			(at 0.9125 0 270)
 			(size 0.975 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -4706,7 +4706,7 @@
 	(footprint "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
 		(layer "F.Cu")
 		(uuid "46bf5fb3-8501-4736-a156-2e483b199442")
-		(at 119.4 115)
+		(at 116.75 115)
 		(property "Reference" "U2"
 			(at 0 -3.3 0)
 			(unlocked yes)
@@ -6647,9 +6647,9 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "5e246917-9785-4a0b-846e-67bf3380cb0d")
-		(at 114.79 118.7 180)
+		(at 112.14 118.7 180)
 		(property "Reference" "C6"
-			(at 0 -1.68 180)
+			(at 0 -1.68 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "3a9dfb1e-676f-45b5-a62e-ae77a111d255")
@@ -6661,7 +6661,7 @@
 			)
 		)
 		(property "Value" "4.7u"
-			(at 0 1.68 180)
+			(at 0 1.68 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6674,7 +6674,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A475KAQNNNE_C1779.pdf"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "375c272e-64e7-4905-a80d-10796ecb1fec")
@@ -6685,7 +6685,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "57026453-1442-40d8-aa8a-89bf558a569d")
@@ -6696,7 +6696,7 @@
 			)
 		)
 		(property "Group" "USB bridge"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -6709,7 +6709,7 @@
 			)
 		)
 		(property "MPN" "CL21A475KAQNNNE"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -6722,7 +6722,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -6735,7 +6735,7 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=CL21A475KAQNNNE"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -6748,7 +6748,7 @@
 			)
 		)
 		(property "LCSC" "C1779"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -6761,7 +6761,7 @@
 			)
 		)
 		(property "lcsc_link" "https://www.lcsc.com/product-detail/C1779.html"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -6827,7 +6827,7 @@
 			(uuid "9b49e93b-aaca-4c9b-b09a-1dcbf3986244")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "ff0e08dc-b636-4c50-8cf2-1762d58150f5")
@@ -8060,9 +8060,9 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23-6"
 		(layer "F.Cu")
 		(uuid "615099e3-d8e1-4c0b-b47a-82ec8ad84159")
-		(at 109.8 115.45 180)
+		(at 109.55 112.8 180)
 		(property "Reference" "D1"
-			(at 0 -2.4 180)
+			(at 0 -2.4 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "a5f7d04c-580b-4f85-8386-67411ecdfa6a")
@@ -8074,7 +8074,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 0 2.399999 180)
+			(at 0 2.399999 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8087,7 +8087,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "885997b6-ec38-438f-bf35-0caa63984ab4")
@@ -8098,7 +8098,7 @@
 			)
 		)
 		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ecdb0b92-1289-40ce-b9f8-b6d0ba8f5f67")
@@ -8109,7 +8109,7 @@
 			)
 		)
 		(property "Group" "USB connector"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8122,7 +8122,7 @@
 			)
 		)
 		(property "MPN" "USBLC6-2SC6"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8135,7 +8135,7 @@
 			)
 		)
 		(property "Manufacturer" "STMicroelectronics"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8148,7 +8148,7 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=USBLC6-2SC6"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8161,7 +8161,7 @@
 			)
 		)
 		(property "LCSC" "C7519"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8174,7 +8174,7 @@
 			)
 		)
 		(property "lcsc_link" "https://www.lcsc.com/product-detail/C7519.html"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8402,7 +8402,7 @@
 			(uuid "c1fcdf12-6969-488d-b01d-bb91ee282b50")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "c314310d-6b58-48db-8d59-52b153780965")
@@ -8478,9 +8478,9 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "6d1cafb2-0f38-4d2b-84e9-260d054ed1bf")
-		(at 109.25 111 180)
+		(at 114.9 110.6 180)
 		(property "Reference" "R4"
-			(at 0 -1.43)
+			(at 0 -1.43 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "bdab136c-8af3-466d-9e25-6bd9908c7bae")
@@ -8492,7 +8492,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 0 1.43)
+			(at 0 1.43 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8505,7 +8505,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-075K1L"
-			(at 0 0)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "99589ba6-ac5c-495f-bd56-17da447d5d8a")
@@ -8516,7 +8516,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 0 0)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f1c08ea6-3375-49bb-a6bc-34f98b7ad755")
@@ -8527,7 +8527,7 @@
 			)
 		)
 		(property "Group" "USB connector"
-			(at 0 0)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8540,7 +8540,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-075K1L"
-			(at 0 0)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8553,7 +8553,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 0 0)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8566,7 +8566,7 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=RC0603FR-075K1L"
-			(at 0 0)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8579,7 +8579,7 @@
 			)
 		)
 		(property "LCSC" "C105580"
-			(at 0 0)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8592,7 +8592,7 @@
 			)
 		)
 		(property "lcsc_link" "https://www.lcsc.com/product-detail/C105580.html"
-			(at 0 0)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8608,12 +8608,6 @@
 		(path "/22bec5ba-68cc-4d2d-a423-3101b53f3dd1/89ffc4a7-9a70-4e3d-957e-0310629878be")
 		(sheetname "/USB serial/")
 		(sheetfile "USB.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.254724 0.5225)
@@ -8658,7 +8652,7 @@
 			(uuid "4b3c55df-02ce-4414-bcce-31c31097c8d0")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "288d4a8b-bf87-417f-9d75-9860c8bd0f20")
@@ -9422,9 +9416,9 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "7bf8a750-3208-4ae4-90c0-629f462ef1bc")
-		(at 107.05 118 180)
+		(at 108.55 116.6 90)
 		(property "Reference" "R5"
-			(at 0 -1.43 180)
+			(at 0 -1.43 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "1a12f5d3-8dbf-4ed8-9f31-3ca5ea4d1f24")
@@ -9436,7 +9430,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 0 1.43 180)
+			(at 0 1.43 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9449,7 +9443,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-075K1L"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "75f2675c-4264-489e-b058-d19337c7f48f")
@@ -9460,7 +9454,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "eaab343e-7c09-48ec-a1cf-68498ea44b0b")
@@ -9471,7 +9465,7 @@
 			)
 		)
 		(property "Group" "USB connector"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9484,7 +9478,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-075K1L"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9497,7 +9491,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9510,7 +9504,7 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=RC0603FR-075K1L"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9523,7 +9517,7 @@
 			)
 		)
 		(property "LCSC" "C105580"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9536,7 +9530,7 @@
 			)
 		)
 		(property "lcsc_link" "https://www.lcsc.com/product-detail/C105580.html"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9560,16 +9554,6 @@
 		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.254724 0.5225)
-			(end 0.254724 0.5225)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "7990a13a-c8c2-4b15-b9bb-523bf85093c3")
-		)
-		(fp_line
 			(start -0.254724 -0.5225)
 			(end 0.254724 -0.5225)
 			(stroke
@@ -9578,6 +9562,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "47236571-4858-4fa0-824b-889ff3c3eaff")
+		)
+		(fp_line
+			(start -0.254724 0.5225)
+			(end 0.254724 0.5225)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7990a13a-c8c2-4b15-b9bb-523bf85093c3")
 		)
 		(fp_rect
 			(start -1.65 -0.73)
@@ -9602,7 +9596,7 @@
 			(uuid "826e10b4-bdca-4106-a50d-fd1c797c8c76")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "16e88bb1-5e8a-4eb4-a511-6c93e257817d")
@@ -9614,7 +9608,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.9125 0 180)
+			(at -0.9125 0 90)
 			(size 0.975 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -9623,7 +9617,7 @@
 			(uuid "348d48eb-c5dc-4d4e-bfc5-39ed549c23a2")
 		)
 		(pad "2" smd roundrect
-			(at 0.9125 0 180)
+			(at 0.9125 0 90)
 			(size 0.975 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -9638,7 +9632,7 @@
 		(uuid "7e367d7e-ee97-4581-968d-d096c6aa7a27")
 		(at 110.922 104.956 180)
 		(property "Reference" "J2"
-			(at 0 -5.8)
+			(at 0 -5.8 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "a1c9f6bf-01d8-4da3-adf1-11a1ef1d0bf9")
@@ -9650,7 +9644,7 @@
 			)
 		)
 		(property "Value" "LiPo • JST PH"
-			(at 0 5.8)
+			(at 0 5.8 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9663,7 +9657,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
-			(at 0 0)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "74a20b53-d606-4b13-8911-363715959b9b")
@@ -9674,7 +9668,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 0 0)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4fb167c4-4c1d-4e2d-9a74-e826492a191f")
@@ -9685,7 +9679,7 @@
 			)
 		)
 		(property "Group" "LiPo charging"
-			(at 0 0)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9698,7 +9692,7 @@
 			)
 		)
 		(property "MPN" "S2B-PH-SM4-TB(LF)(SN)"
-			(at 0 0)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9711,7 +9705,7 @@
 			)
 		)
 		(property "Manufacturer" "JST"
-			(at 0 0)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9724,7 +9718,7 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=S2B-PH-SM4-TB%28LF%29%28SN%29"
-			(at 0 0)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9737,7 +9731,7 @@
 			)
 		)
 		(property "LCSC" "C295747"
-			(at 0 0)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9750,7 +9744,7 @@
 			)
 		)
 		(property "lcsc_link" "https://www.lcsc.com/product-detail/C295747.html"
-			(at 0 0)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -10134,7 +10128,7 @@
 			(uuid "5c3f2709-cf01-4a69-ba5f-b90f0325a00b")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.5)
+			(at 0 1.5 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "8f5a072b-c0fe-488d-b76c-12b5dc2657f4")
@@ -10967,7 +10961,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "8af95f5b-0355-4b54-9465-0b564b897551")
-		(at 117.9 118.3)
+		(at 115.25 118.3)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C5"
@@ -12001,11 +11995,11 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "a0d916e5-dfeb-438e-9220-f4d1b626b5af")
-		(at 115.65 115.91 180)
+		(at 113 115.91 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C8"
-			(at 0 -1.16 180)
+			(at 0 -1.16 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "d4e0a59a-2ae4-4244-97bf-731de1d6d275")
@@ -12017,7 +12011,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 0 1.16 180)
+			(at 0 1.16 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
@@ -12030,7 +12024,7 @@
 			)
 		)
 		(property "Datasheet" "https://www1.futureelectronics.com/doc/Samsung%20Electro-Mechanics/CL05B104KB54PNC.pdf"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "72a21576-ed9f-415c-906a-ba64e3353d95")
@@ -12041,7 +12035,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "22715520-77ec-4b24-ba32-d049c3ee71f5")
@@ -12052,7 +12046,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
@@ -12065,7 +12059,7 @@
 			)
 		)
 		(property "Group" "USB bridge"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12078,7 +12072,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12091,7 +12085,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12104,7 +12098,7 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=CL05B104KB54PNC"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12117,7 +12111,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12130,7 +12124,7 @@
 			)
 		)
 		(property "lcsc_link" "https://www.lcsc.com/product-detail/C307331.html"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12197,7 +12191,7 @@
 			(uuid "e1b1984d-67cb-4b4a-8993-14a90488c199")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "fc9526d8-3933-49cf-88c9-948a713dd267")
@@ -13629,11 +13623,11 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "b42a09ee-1639-42e7-a49a-eba67484f68f")
-		(at 115.65 117.02 180)
+		(at 113 117.02 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C7"
-			(at 0 -1.16 180)
+			(at 0 -1.16 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "546e79c6-16ee-49c9-b87e-98f00a96e2f5")
@@ -13645,7 +13639,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 0 1.16 180)
+			(at 0 1.16 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13658,7 +13652,7 @@
 			)
 		)
 		(property "Datasheet" "https://www1.futureelectronics.com/doc/Samsung%20Electro-Mechanics/CL05B104KB54PNC.pdf"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5a90c117-cf15-4780-bc10-d0a2ea90fa69")
@@ -13669,7 +13663,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a25e172d-63c7-49a4-9cd1-c3b55e6c299e")
@@ -13680,7 +13674,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13693,7 +13687,7 @@
 			)
 		)
 		(property "Group" "USB bridge"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13706,7 +13700,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13719,7 +13713,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13732,7 +13726,7 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=CL05B104KB54PNC"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13745,7 +13739,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13758,7 +13752,7 @@
 			)
 		)
 		(property "lcsc_link" "https://www.lcsc.com/product-detail/C307331.html"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -13825,7 +13819,7 @@
 			(uuid "c5b18494-93b4-4821-868e-10be00a4b45c")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "68df3ebf-8859-4177-9d9a-e5db5b67310f")
@@ -14992,7 +14986,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "eae33500-2d5d-4cca-91af-f45a6a9e900a")
-		(at 120.95 118.7)
+		(at 118.3 118.7)
 		(property "Reference" "C4"
 			(at 0 -1.68 0)
 			(unlocked yes)
@@ -15207,6 +15201,8 @@
 		(layer "F.Cu")
 		(uuid "ebca8612-f69e-44d7-9dc9-285b9b34fdf1")
 		(at 135.3 106.3)
+		(descr "Tag-Connect programming header; http://www.tag-connect.com/Materials/TC2030-IDC-NL.pdf")
+		(tags "tag connect programming header pogo pins")
 		(property "Reference" "J6"
 			(at 0 2.7 0)
 			(unlocked yes)
@@ -15284,12 +15280,6 @@
 		(path "/fe10ebf6-fb16-4dfa-8c53-1af698b54fee")
 		(sheetname "/")
 		(sheetfile "BaldWave.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "5" "3" "4" "2" "6")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.905 1.27)
@@ -15450,14 +15440,44 @@
 			(pintype "input")
 			(uuid "89b89121-e4b2-4702-af38-993e1d2fcded")
 		)
+		(zone
+			(layer "F.Cu")
+			(uuid "cdccc60b-3e69-4e12-879b-1fbe0caf65fe")
+			(hatch full 0.508)
+			(connect_pads
+				(clearance 0)
+			)
+			(min_thickness 0.254)
+			(keepout
+				(tracks allowed)
+				(vias not_allowed)
+				(pads allowed)
+				(copperpour not_allowed)
+				(footprints not_allowed)
+			)
+			(placement
+				(enabled no)
+				(sheetname "")
+			)
+			(fill
+				(thermal_gap 0.508)
+				(thermal_bridge_width 0.508)
+				(island_removal_mode 0)
+			)
+			(polygon
+				(pts
+					(xy 136.57 105.665) (xy 134.03 105.665) (xy 134.03 106.935) (xy 136.57 106.935)
+				)
+			)
+		)
 		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "eea78853-b388-412f-9b81-9d71a7ffcf6b")
-		(at 122.85 115.95 -90)
+		(at 121.35 117.8 90)
 		(property "Reference" "R7"
-			(at 0 -1.43 270)
+			(at 0 -1.43 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "ab3a272d-fc1e-4e08-bf4e-a28377c41017")
@@ -15469,7 +15489,7 @@
 			)
 		)
 		(property "Value" "22.1k"
-			(at 0 1.43 270)
+			(at 0 1.43 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
@@ -15482,7 +15502,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0722K1L"
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "db3ecd7e-715a-421c-9049-5f9f61662c80")
@@ -15493,7 +15513,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6fdd3e2a-25ed-4726-863c-676c60924148")
@@ -15504,7 +15524,7 @@
 			)
 		)
 		(property "Group" "USB bridge"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -15517,7 +15537,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-0722K1L"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -15530,7 +15550,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -15543,7 +15563,7 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=RC0603FR-0722K1L"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -15556,7 +15576,7 @@
 			)
 		)
 		(property "LCSC" "C137768"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -15569,7 +15589,7 @@
 			)
 		)
 		(property "lcsc_link" "https://www.lcsc.com/product-detail/C137768.html"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -15593,16 +15613,6 @@
 		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.254724 0.522499)
-			(end 0.254724 0.522499)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "57fa2f23-062c-4d17-a3fa-5ccd1d4fa7a3")
-		)
-		(fp_line
 			(start -0.254724 -0.5225)
 			(end 0.254724 -0.5225)
 			(stroke
@@ -15611,6 +15621,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "9e0c2a3b-b640-46a8-a8e4-7c367faf0616")
+		)
+		(fp_line
+			(start -0.254724 0.522499)
+			(end 0.254724 0.522499)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "57fa2f23-062c-4d17-a3fa-5ccd1d4fa7a3")
 		)
 		(fp_rect
 			(start -1.65 -0.730001)
@@ -15635,7 +15655,7 @@
 			(uuid "7f22ee59-028a-4c4b-8403-7a4ab3620f0d")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "3fc2b783-b4d2-40c3-9a35-3b2963a84046")
@@ -15647,7 +15667,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.9125 0 270)
+			(at -0.9125 0 90)
 			(size 0.975 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -15656,7 +15676,7 @@
 			(uuid "339a75aa-9c18-4717-a1c9-a463b221ee20")
 		)
 		(pad "2" smd roundrect
-			(at 0.9125 0 270)
+			(at 0.9125 0 90)
 			(size 0.975 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -15670,6 +15690,8 @@
 		(layer "F.Cu")
 		(uuid "f65cd70e-61eb-4137-b7a8-46e2bd9ba13d")
 		(at 146.2 114.1)
+		(descr "Hirose U.FL Coaxial (https://www.hirose.com/en/product/document?clcode=CL0331-0472-2-01&productname=U.FL-R-SMT-1(01)&series=U.FL&documenttype=2DDrawing&lang=en&documentid=0000940668)")
+		(tags "Hirose U.FL Coaxial")
 		(property "Reference" "J5"
 			(at 0 -3.2 0)
 			(unlocked yes)
@@ -15799,12 +15821,6 @@
 		(path "/f4a7d62b-66d5-4bbb-bf8a-2a32885314b8")
 		(sheetname "/")
 		(sheetfile "BaldWave.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.99 -0.94)
@@ -15818,17 +15834,17 @@
 			(uuid "51fdd965-09b5-4dd4-8818-6c73ee430a96")
 		)
 		(fp_line
-			(start -1.360001 -1.4)
-			(end -1.360001 -0.76)
+			(start -1.36 -1.4)
+			(end -1.36 -0.76)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "afc2f457-07a7-408b-9ae3-9deee46d7448")
+			(uuid "5ba01b2e-0d57-4c0d-a828-31ad8235b6b2")
 		)
 		(fp_line
-			(start -1.360001 -0.76)
+			(start -1.36 -0.76)
 			(end -1.99 -0.76)
 			(stroke
 				(width 0.12)
@@ -15838,14 +15854,14 @@
 			(uuid "a6c1c2a0-ad44-4678-b6a3-abdee426a4fe")
 		)
 		(fp_line
-			(start -1.360001 1.4)
-			(end -1.360001 0.76)
+			(start -1.36 1.4)
+			(end -1.36 0.76)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "5ba01b2e-0d57-4c0d-a828-31ad8235b6b2")
+			(uuid "afc2f457-07a7-408b-9ae3-9deee46d7448")
 		)
 		(fp_line
 			(start 1.36 -1.35)
@@ -15859,13 +15875,13 @@
 		)
 		(fp_poly
 			(pts
-				(xy 1.6 -1.8) (xy 1.8 -1.8) (xy 1.8 1.8) (xy 1.6 1.8) (xy 1.6 2.5) (xy -1.600001 2.5) (xy -1.600001 1.8)
-				(xy -1.8 1.8) (xy -1.8 1) (xy -2.55 1) (xy -2.55 -1) (xy -1.8 -1) (xy -1.8 -1.8) (xy -1.600001 -1.8)
-				(xy -1.600001 -2.5) (xy 1.6 -2.5)
+				(xy 1.6 -1.8) (xy 1.8 -1.8) (xy 1.8 1.8) (xy 1.6 1.8) (xy 1.6 2.5) (xy -1.6 2.5) (xy -1.6 1.8) (xy -1.8 1.8)
+				(xy -1.8 1) (xy -2.55 1) (xy -2.55 -1) (xy -1.8 -1) (xy -1.8 -1.8) (xy -1.6 -1.8) (xy -1.6 -2.5)
+				(xy 1.6 -2.5)
 			)
 			(stroke
 				(width 0.05)
-				(type solid)
+				(type default)
 			)
 			(fill no)
 			(layer "F.CrtYd")
@@ -15932,27 +15948,27 @@
 			(uuid "442ac4c5-4968-4102-ad4d-c23ff36ebd29")
 		)
 		(fp_line
-			(start -0.900001 -1.5)
-			(end -0.900001 -1.3)
+			(start -0.9 -1.5)
+			(end -0.9 -1.3)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "c2ed5d3d-a828-47f5-b56e-8df9563172e7")
+			(uuid "e17c7230-aed9-4920-bb1f-f84108cd1dac")
 		)
 		(fp_line
-			(start -0.900001 -1.5)
-			(end 0.899999 -1.5)
+			(start -0.9 -1.5)
+			(end 0.9 -1.5)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "d9b7f636-3476-4203-8e91-be7b066d9d18")
+			(uuid "5ab06cb1-1b6a-40ac-8ddc-693facb468e9")
 		)
 		(fp_line
-			(start -0.900001 -1.3)
+			(start -0.9 -1.3)
 			(end -1.3 -1.3)
 			(stroke
 				(width 0.1)
@@ -15962,7 +15978,7 @@
 			(uuid "eac7acc9-5fdd-483f-9c29-663c889376e9")
 		)
 		(fp_line
-			(start -0.900001 1.3)
+			(start -0.9 1.3)
 			(end -1.3 1.3)
 			(stroke
 				(width 0.1)
@@ -15972,8 +15988,28 @@
 			(uuid "1634fee6-f880-4e95-9db2-26c469a3656e")
 		)
 		(fp_line
-			(start -0.900001 1.5)
-			(end -0.900001 1.3)
+			(start -0.9 1.5)
+			(end -0.9 1.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c2ed5d3d-a828-47f5-b56e-8df9563172e7")
+		)
+		(fp_line
+			(start -0.9 1.5)
+			(end 0.9 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d9b7f636-3476-4203-8e91-be7b066d9d18")
+		)
+		(fp_line
+			(start 0.9 -1.5)
+			(end 0.9 -1.3)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -15982,18 +16018,8 @@
 			(uuid "0935edde-c85f-4ee0-bfc5-5052e81db1a2")
 		)
 		(fp_line
-			(start -0.900001 1.5)
-			(end 0.899999 1.5)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "e17c7230-aed9-4920-bb1f-f84108cd1dac")
-		)
-		(fp_line
-			(start 0.899999 -1.5)
-			(end 0.899999 -1.3)
+			(start 0.9 1.5)
+			(end 0.9 1.3)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -16002,18 +16028,8 @@
 			(uuid "30cdd829-d149-4938-b2e6-f7df6f25d742")
 		)
 		(fp_line
-			(start 0.899999 1.5)
-			(end 0.899999 1.3)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "5ab06cb1-1b6a-40ac-8ddc-693facb468e9")
-		)
-		(fp_line
 			(start 1.3 -1.3)
-			(end 0.899999 -1.3)
+			(end 0.9 -1.3)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -16033,7 +16049,7 @@
 		)
 		(fp_line
 			(start 1.3 1.3)
-			(end 0.899999 1.3)
+			(end 0.9 1.3)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -16083,14 +16099,45 @@
 			(pintype "passive")
 			(uuid "526e7bd4-61a1-4c74-a461-e3ab20d5ad7b")
 		)
+		(zone
+			(layer "F.Cu")
+			(uuid "071a62eb-b25f-42ba-9253-a95b8a33288f")
+			(name "top_keepout")
+			(hatch edge 0.5)
+			(connect_pads
+				(clearance 0)
+			)
+			(min_thickness 0.25)
+			(keepout
+				(tracks not_allowed)
+				(vias not_allowed)
+				(pads not_allowed)
+				(copperpour not_allowed)
+				(footprints allowed)
+			)
+			(placement
+				(enabled no)
+				(sheetname "")
+			)
+			(fill
+				(thermal_gap 0.5)
+				(thermal_bridge_width 0.5)
+				(island_removal_mode 0)
+			)
+			(polygon
+				(pts
+					(xy 147.3 113.15) (xy 145.21 113.15) (xy 145.21 115.05) (xy 147.3 115.05)
+				)
+			)
+		)
 		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "f8b0d21f-6232-45a0-b1ed-a7e49d3917f1")
-		(at 111.1 118)
+		(at 120.4 114.1 90)
 		(property "Reference" "R6"
-			(at 0 -1.43 0)
+			(at 0 -1.43 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "39073cc2-ebf7-4b45-8945-7949a4ca2c3a")
@@ -16102,7 +16149,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 1.43 0)
+			(at 0 1.43 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
@@ -16115,7 +16162,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071KL"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bf79df3f-061b-42d2-9b72-a61101935357")
@@ -16126,7 +16173,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "17411b31-a7a4-4700-bc13-7b8b4e95d557")
@@ -16137,7 +16184,7 @@
 			)
 		)
 		(property "Group" "USB bridge"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16150,7 +16197,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-071KL"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16163,7 +16210,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16176,7 +16223,7 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=RC0603FR-071KL"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16189,7 +16236,7 @@
 			)
 		)
 		(property "LCSC" "C22548"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16202,7 +16249,7 @@
 			)
 		)
 		(property "lcsc_link" "https://www.lcsc.com/product-detail/C22548.html"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16268,7 +16315,7 @@
 			(uuid "c830140c-ffd2-43a2-9a2e-530bee6b41b1")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "f619f297-f564-45d9-9e2e-dc46865d1b60")
@@ -16280,7 +16327,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.9125 0)
+			(at -0.9125 0 90)
 			(size 0.975 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -16289,7 +16336,7 @@
 			(uuid "17860174-990f-4593-94ae-2c83e93ce36a")
 		)
 		(pad "2" smd roundrect
-			(at 0.9125 0)
+			(at 0.9125 0 90)
 			(size 0.975 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -16382,6 +16429,230 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "d0bf081a-4fe8-40e2-91ae-984443a92cb8")
+	)
+	(segment
+		(start 105.42 112.18)
+		(end 106.165 112.18)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DP")
+		(uuid "0be64fc7-dc75-4d00-a74b-85f31c34094f")
+	)
+	(segment
+		(start 105.42 111.18)
+		(end 104.92 111.68)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DP")
+		(uuid "10592fdc-705a-4f82-8a69-0e748bcfc673")
+	)
+	(segment
+		(start 111.48 111.85)
+		(end 114.38 114.75)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DP")
+		(uuid "37ed4768-dc35-438f-9851-374e4f9a9794")
+	)
+	(segment
+		(start 106.165 111.18)
+		(end 107.3 111.18)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DP")
+		(uuid "4f0db1b4-f955-49dd-a4be-5bf8380c3aef")
+	)
+	(segment
+		(start 108.4125 111.85)
+		(end 110.6875 111.85)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DP")
+		(uuid "58b5fe5c-1041-466d-8293-8da1e2165d10")
+	)
+	(segment
+		(start 107.97 111.85)
+		(end 108.4125 111.85)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DP")
+		(uuid "6208f384-ce58-4147-863b-1653f3b476e8")
+	)
+	(segment
+		(start 107.3 111.18)
+		(end 107.97 111.85)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DP")
+		(uuid "68476ed2-1bcd-4f80-82ce-94946165943f")
+	)
+	(segment
+		(start 104.92 111.68)
+		(end 105.42 112.18)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DP")
+		(uuid "85df1604-1610-43fe-a7c7-41aa4ccf30a5")
+	)
+	(segment
+		(start 114.38 114.75)
+		(end 114.8125 114.75)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DP")
+		(uuid "9ae3eafa-e27a-478e-92f8-51fc3a472abe")
+	)
+	(segment
+		(start 106.165 111.18)
+		(end 105.42 111.18)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DP")
+		(uuid "ef38e393-23ba-4ea2-937d-0fce7b58aa65")
+	)
+	(segment
+		(start 110.6875 111.85)
+		(end 111.48 111.85)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DP")
+		(uuid "f64e7a64-1577-4980-a6a9-5dfa25f47581")
+	)
+	(segment
+		(start 106.165 110.68)
+		(end 105.33 110.68)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DM")
+		(uuid "06a20eb7-525f-4b99-8b18-556b4f16c201")
+	)
+	(segment
+		(start 114.2325 115.25)
+		(end 114.8125 115.25)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DM")
+		(uuid "4c8d1453-479d-4858-8396-093b5a0eac90")
+	)
+	(segment
+		(start 108.4125 113.75)
+		(end 110.6875 113.75)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DM")
+		(uuid "57377292-04bf-4649-bdc9-9dbabf935580")
+	)
+	(segment
+		(start 107.85 113.75)
+		(end 108.4125 113.75)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DM")
+		(uuid "6469f444-4632-403c-864b-a896c3dbb1ba")
+	)
+	(segment
+		(start 106.86 111.68)
+		(end 107.35 112.17)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DM")
+		(uuid "6599d4fa-e988-4c1f-b737-6f3a7fa4496a")
+	)
+	(segment
+		(start 111.6875 113.75)
+		(end 112.21 113.2275)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DM")
+		(uuid "6a45d57a-f351-489e-bcc9-513f47fc877c")
+	)
+	(segment
+		(start 110.6875 113.75)
+		(end 111.6875 113.75)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DM")
+		(uuid "6d8815ec-8308-486c-9032-d3013f79c875")
+	)
+	(segment
+		(start 107.35 113.25)
+		(end 107.85 113.75)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DM")
+		(uuid "7ffaa71c-a6dd-4f09-8b22-687eb2f1e95f")
+	)
+	(segment
+		(start 106.165 111.68)
+		(end 106.86 111.68)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DM")
+		(uuid "a54c3844-cc08-46d0-9210-284f467a3082")
+	)
+	(segment
+		(start 107.35 112.17)
+		(end 107.35 113.25)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DM")
+		(uuid "b52818db-58ae-45f9-964d-840dd54a8edf")
+	)
+	(segment
+		(start 105.33 110.68)
+		(end 105.1 110.45)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DM")
+		(uuid "c6b08a8d-8c61-4d3e-906d-9016bac5b578")
+	)
+	(segment
+		(start 112.21 113.2275)
+		(end 114.2325 115.25)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "/USB serial/USB_DM")
+		(uuid "d35f3335-a5bc-4796-a7c5-2c05790f51e0")
+	)
+	(via
+		(at 107.35 113.25)
+		(size 0.5)
+		(drill 0.25)
+		(layers "F.Cu" "B.Cu")
+		(net "/USB serial/USB_DM")
+		(uuid "80b49ef7-16fb-43ee-a608-3a5a3faf91aa")
+	)
+	(via
+		(at 105.1 110.45)
+		(size 0.5)
+		(drill 0.25)
+		(layers "F.Cu" "B.Cu")
+		(net "/USB serial/USB_DM")
+		(uuid "bcc21004-c1d2-4324-aaaf-c205f0d0cf1c")
+	)
+	(segment
+		(start 105.1 111)
+		(end 107.35 113.25)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/USB serial/USB_DM")
+		(uuid "2416e52c-c3da-468b-94c4-1c256b129ccb")
+	)
+	(segment
+		(start 105.1 110.45)
+		(end 105.1 111)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/USB serial/USB_DM")
+		(uuid "6d23fb1f-b4c8-4871-9af2-0c646f447933")
+	)
+	(segment
+		(start 142.7 114.1)
+		(end 144.675 114.1)
+		(width 0.35)
+		(layer "F.Cu")
+		(net "/RF_50R")
+		(uuid "358f3ebe-7f7b-48b4-a18c-1bb4b5d7cb6a")
 	)
 	(embedded_fonts no)
 )
