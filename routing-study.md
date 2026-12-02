@@ -33,10 +33,30 @@ The three trials in each loop start from the same placement. They share the crit
 | 2 | 1 | 5 | 122 | 865.51 |
 | 2 | 2 | 5 | 122 | 918.10 |
 | 2 | 3 | 5 | 118 | 910.56 |
+| 3 | 1 | 1 | 119 | 978.43 |
+| 3 | 2 | 2 | 113 | 958.81 |
+| 3 | 3 | 2 | 122 | 908.12 |
 
 **Loop 1.** The previous placement gained dedicated ground and +3V3 planes with local via access. Trial 1 connected A0. Moving its AREF via 0.005 mm cleared the inner-layer spacing to the adjacent header hole. At this checkpoint, D1 pad 5 still needed VBUS. The saved board had one continuous filled polygon on each inner layer and the same 15 DRC errors as the four-layer baseline.
 
 **Loop 2.** D1 moved 0.08 mm left and 0.35 mm toward the USB-C VBUS contact. R5 moved 0.25 mm to clear D1. All three raw trials connected D1 and left five other opens. The retained layout reused loop 1’s completed data routing with the new placements. D1 now has a 0.40 mm VBUS branch from J1.A9 and a ground via on the opposite side of the package. Moving the duplicated D− contact’s via and adjusting the adjoining VBUS run cleared the USB breakout. The saved board had zero opens, 127 vias and 998.47 mm of track. Its 15 remaining DRC errors matched the baseline by item.
+
+**Loop 3.** Rotating D2 by 180° and moving it 2.87 mm toward USB-C put its VBUS land closer to the charger and its VSYS land beside the regulator input. R12, the charge-LED resistor, moved into the freed space. R11 shifted 0.10 mm right and 0.60 mm down to clear D2’s courtyard. The three trials left DBG_TX, D12/D13, or A3/AREF open. The retained board combines the fully connected data routing with the revised power placement. The 0.40 mm charger-to-diode trace runs entirely on the front. Two extra vias serve the relocated LED branch.
+
+| Routed power path | Loop 2 length / vias | Loop 3 length / vias |
+|---|---:|---:|
+| USB-C VBUS to D2 input | 26.02 mm / 0 | 20.56 mm / 0 |
+| Charger VBUS (U5.4) to D2 input | 26.85 mm / 2 | 6.43 mm / 0 |
+| D2 output to regulator input (U6.1) | 2.35 mm / 0 | 2.17 mm / 0 |
+| Battery connector to power MOSFET (Q1.3) | 12.45 mm / 2 | 12.45 mm / 2 |
+
+Lengths follow the shortest connected copper centerline between pad centers and exclude via barrels. The USB-C measurement starts at the nearest connected VBUS contact. Compared with loop 2, the final board adds two vias and 10.54 mm of total track to shorten the supply paths above.
+
+### Final four-layer checks
+
+- KiCad reported **zero opens, zero shorts and zero schematic parity findings** after saving the zone fills and reopening the board. The layout has 54 front-side footprints, 129 through-vias and 1,009.02 mm of signal and power tracks, all on the outer layers. No via center falls in an SMD land.
+- Each inner plane fills as one continuous polygon. The 1.975 mm RF feed is one 0.35 mm front-layer track with no vias. The filled ground plane covered all 500 sample points across a 0.50 mm strip beneath it. Its 50 Ω target still requires an impedance check against the fabrication geometry.
+- The 15 remaining DRC errors match the four-layer baseline by item: five courtyard overlaps, four U1 pad-spacing errors, four J1 locating-hole clearances and two J5 solder-mask bridges. Two courtyard overlaps follow the requested JST placement. The other three involve the mounting holes and headers. KiCad also reported 221 warnings, including 72 silkscreen overlaps and 43 footprint-library differences. The new placement added three silkscreen-overlap warnings relative to the 218-warning baseline.
 
 ## Earlier two-layer study
 
