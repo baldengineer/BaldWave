@@ -1,5 +1,19 @@
 # BaldWave routing study
 
+## Probe pads and top-side SWD header
+
+J6 uses the ten-contact Samtec header on the component side. Pin 1 is the 3.3 V reference. TP1 and TP2 are exposed 1 mm square lands on module pins 18 and 24. J5's mating center is at x = 147.0475 mm, halfway between U1's courtyard at 143.295 mm and the right edge at 150.800 mm. Ground is on In1.Cu beneath the 2.8225 mm straight RF feed.
+
+| Front-layer section | Finished-layout geometry | Estimated impedance |
+|---|---|---:|
+| RF to U.FL | 0.35 mm wide, about 0.625 mm clearance to the side pour along the feed | 50.1 Ω single-ended |
+| USB D+/D− paired approach to U2 | 0.25 mm wide, about 0.167 mm edge gap on the parallel diagonal | 92.6 Ω differential |
+| USB through D1 | 0.41 and 0.42 mm wide, 1.6225 mm edge gap across the wide middle section | About 89–92 Ω differential |
+
+The estimates use a two-dimensional quasi-static field calculation with 0.2104 mm prepreg (Dk 4.4), 35 µm outer copper and the adjacent ground plane. The model assumes mask Dk 3.8, 15.24 µm of mask above copper, 30.48 µm between traces and a 17.78 µm top-to-bottom etch-width difference. A nearby VBUS trace comes within 0.293 mm of the widened D− copper. Modeling it as continuous AC ground gives the low end of the D1 range. The connector launches, TVS pads, bends and crossover vias have local discontinuities. Production impedance depends on the finished copper and dielectric geometry. [JLCPCB impedance calculator guidance](https://jlcpcb.com/help/article/user-guide-to-the-jlcpcb-impedance-calculator)
+
+Samples taken every 0.025 mm along the center and edges of the rerouted copper found ground under all 342 RF samples and all 1,284 D+ samples. On D−, 123 of 1,416 samples fall within the via-antipad region at the USB-C crossover. The saved board passes schematic parity with zero opens, shorts and dangling copper. The 15 existing footprint geometry errors remain in the DRC report.
+
 ## Four-layer stack and design rules
 
 The four-layer study starts from `17e5629`. The layer order is front signal, GND, +3V3 and back signal. USB VBUS, VBAT and VSYS remain separate from the +3V3 plane. The USB-C socket, battery socket, Feather headers and four mounting holes retain their mechanical datums.
