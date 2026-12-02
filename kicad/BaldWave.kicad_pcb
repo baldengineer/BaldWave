@@ -583,6 +583,7 @@
 			(at -2.23 -2.91 0)
 			(unlocked yes)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "41409f0d-b244-4760-b236-e90cc12f4475")
 			(effects
 				(font
@@ -1395,6 +1396,7 @@
 			(at -0.05 2.8 0)
 			(unlocked yes)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "a22aaf23-6308-4195-b514-cfd1a368f995")
 			(effects
 				(font
@@ -3638,6 +3640,7 @@
 			(at 0.06 -0.06 0)
 			(unlocked yes)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "a1be5e7c-8c8d-4cd4-beda-6f59e16a86b0")
 			(effects
 				(font
@@ -6431,6 +6434,7 @@
 			(at -0.4 -2.5 0)
 			(unlocked yes)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "02dc741f-d0c4-487a-abb6-3d4c97b53f5e")
 			(effects
 				(font
@@ -8279,6 +8283,7 @@
 			(at 0.1 4.4 0)
 			(unlocked yes)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "b3808be8-d37b-4cf4-8673-06304d12395e")
 			(effects
 				(font
@@ -8750,6 +8755,7 @@
 			(at -0.16 -0.06 0)
 			(unlocked yes)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "d999fa3a-a9d5-42a8-a0de-391f8ae2594d")
 			(effects
 				(font
@@ -9241,6 +9247,7 @@
 			(at -0.06 -0.06 0)
 			(unlocked yes)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "a1c9f6bf-01d8-4da3-adf1-11a1ef1d0bf9")
 			(effects
 				(font
@@ -11142,6 +11149,7 @@
 			(at -0.05 -1.75 0)
 			(unlocked yes)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "7dd36049-a341-485f-9c86-63d96a40dc25")
 			(effects
 				(font
@@ -11815,6 +11823,7 @@
 			(at -1.22 -4.55 0)
 			(unlocked yes)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "7de7dd6c-29b6-483c-8215-e4ff4c1e9cbf")
 			(effects
 				(font
@@ -16476,66 +16485,6 @@
 				(size 1 1)
 				(thickness 0.15)
 			)
-		)
-	)
-	(gr_text "D3 CHG"
-		(at 119.3 108.85 0)
-		(layer "B.SilkS")
-		(uuid "baf6211d-da08-4354-9334-9a1012d1a9c6")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "J6 SWD"
-		(at 131.699999 108.85 0)
-		(layer "B.SilkS")
-		(uuid "0fdc5720-b1ee-46a4-91c0-80f2cad67b8e")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "18 DECOUPLE"
-		(at 141 108.85 0)
-		(layer "B.SilkS")
-		(uuid "ee731558-865e-4673-aa4f-c7a54d86f2ac")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "24 VDCDC"
-		(at 141 111.03 0)
-		(layer "B.SilkS")
-		(uuid "d4536bd6-d2c2-47ab-bfd9-dcea1fe0a0de")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "SW2 BOOT"
-		(at 144 113.25 0)
-		(layer "B.SilkS")
-		(uuid "c520aa2e-71a7-46c4-94a0-b56c7f2ca169")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify mirror)
 		)
 	)
 	(gr_text "RST"
