@@ -1,8 +1,43 @@
 # BaldWave routing study
 
+## Four-layer stack and design rules
+
+The four-layer study starts from `17e5629`. The layer order is front signal, GND, +3V3 and back signal. USB VBUS, VBAT and VSYS remain separate from the +3V3 plane. The USB-C socket, battery socket, Feather headers and four mounting holes retain their mechanical datums.
+
+The stack uses JLCPCB’s nominal 1.6 mm JLC04161H-7628 option. From the front down, the copper is 35 / 15.2 / 15.2 / 35 µm. Each outer dielectric is 0.2104 mm of 7628 prepreg (Dk 4.4). The central dielectric is 1.065 mm of FR-4 core (Dk 4.6). KiCad reports 1.61668 mm including both 0.01524 mm mask layers. [JLCPCB controlled-impedance stackups](https://jlcpcb.com/impedance)
+
+| Fabrication check | Project limit |
+|---|---:|
+| Minimum track width / copper spacing | 0.09 / 0.09 mm |
+| Via drill / land, fabrication minimum | 0.15 / 0.25 mm |
+| Via drill / land, routing default | 0.25 / 0.50 mm |
+| Copper to routed edge | 0.20 mm |
+| Via-hole to copper / inner PTH-hole to copper | 0.20 / 0.30 mm |
+| Outer PTH-hole to track | 0.28 mm |
+| Via-hole to via-hole / component-hole to component-hole | 0.20 / 0.45 mm |
+| Different-net SMD land spacing / PTH annular ring | 0.15 / 0.15 mm |
+| Green mask expansion / minimum web / mask-to-copper | 0 / 0.10 / 0.09 mm |
+| Silkscreen text height / stroke / clearance | 1.0 / 0.15 / 0.15 mm |
+
+Routing classes retain their wider preferred geometries and at least 0.15 mm clearance, exceeding JLCPCB’s 0.10 mm pad-to-track minimum. The custom DRC also checks slot widths and prevents tracks on the two plane layers. With the previous copper still in place, the new profile reported one open and 15 errors: five footprint courtyard overlaps, four U1 land spacings, four J1 locating-hole clearances and two J5 solder-mask findings. [JLCPCB rigid PCB capabilities](https://jlcpcb.com/capabilities/pcb-capabilities)
+
+### Four-layer routing trials
+
+The three trials in each loop start from the same placement and protected connections. Counts below come from KiCad with the zones refilled. Track length sums copper centerlines on both outer layers and excludes via barrels.
+
+| Loop | Trial | Opens | Vias | Track length (mm) |
+|---|---:|---:|---:|---:|
+| 1 | 1 | 1 | 125 | 995.18 |
+| 1 | 2 | 5 | 114 | 879.80 |
+| 1 | 3 | 3 | 121 | 936.69 |
+
+**Loop 1.** The previous placement gained dedicated ground and +3V3 planes with local via access. Trial 1 connected A0. Moving its AREF via 0.005 mm cleared the inner-layer spacing to the adjacent header hole. At this checkpoint, D1 pad 5 still needed VBUS. The saved board had one continuous filled polygon on each inner layer and the same 15 DRC errors as the four-layer baseline.
+
+## Earlier two-layer study
+
 The study started from the two-layer floorplan at `6f8a1f8`. Each trial started with the previous trial’s routing removed. All 54 footprints stayed on the front. The USB-C receptacle, JST socket, Feather headers, U.FL jack, Tag-Connect footprint and mounting holes kept their positions and rotations.
 
-## Six routing trials
+### Six routing trials
 
 KiCad measured these results after importing each Freerouting session and before adding ground pours. An open is a missing connection reported by KiCad. Copper length is the sum of track centerlines on both layers and excludes via barrels. Both sets used routing seeds 17, 67 and 131 in order. Pass limits and fanout settings varied. All three revised trials shared the same prerouted RF, USB and VBUS-sense connections, the restored J5 and J6 footprint keepouts, and the back-layer RF reserve. The comparison therefore measures placement and routing constraints together.
 
@@ -17,13 +52,13 @@ KiCad measured these results after importing each Freerouting session and before
 
 Every trial had zero copper shorts and zero schematic parity errors. A2 had the fewest opens. B1 used the fewest vias and kept both crystal traces on the front. B2 was shortest but left both SWD signals open. The revised placement reduced via count in every trial. It did not consistently reduce opens.
 
-## Placement decisions
+### Placement decisions
 
 - **RF.** U1 and J5 already had a direct 1.975 mm path. The original runs narrowed part of the feed to 0.2498 mm. A1 and A2 crossed underneath it with bottom-layer signals. The revised runs reserved a 2.35 × 1.10 mm area on the back and held the front trace at 0.35 mm throughout. The target is 50 Ω. The manufacturer’s dielectric thickness and coplanar geometry determine the actual impedance. [ZGM230S data sheet, section 7](https://www.silabs.com/documents/public/data-sheets/zgm230s-datasheet.pdf)
 - **Power.** U2 and its five bypass capacitors C4–C8 moved 2.65 mm toward USB. R7 and R8 moved beside the bridge’s VBUS-sense input, which had remained open in all three original trials. The charger, regulator and their local passives kept their positions.
 - **USB and data.** D1 moved 2.65 mm toward the USB centerline and 0.25 mm toward the receptacle. R4–R6 moved to clear the connector breakout and serve U2. The main USB data paths from the receptacle through D1 to U2 stay on the front. The duplicated D− contact uses two vias. Across the six trials, aggregate D− copper fell from 24.82–26.01 mm to 16.08 mm. These lengths include the receptacle branches and do not measure differential skew.
 
-## Retained board
+### Retained two-layer board
 
 The cleanup pass routed the adjacent U2 reset and VBUS-sense pins together. It kept the crystal traces on the front at 2.03 and 2.98 mm. VBAT and VSYS are 0.40 mm throughout. VBUS and 3V3 use narrower sections at pin escapes.
 
