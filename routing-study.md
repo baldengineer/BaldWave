@@ -4,7 +4,7 @@ The study started from the two-layer floorplan at `6f8a1f8`. Each trial started 
 
 ## Six routing trials
 
-KiCad measured these results after importing each Freerouting session and before adding ground pours. An open is a missing connection reported by KiCad. Copper length is the sum of track centerlines on both layers and excludes via barrels.
+KiCad measured these results after importing each Freerouting session and before adding ground pours. An open is a missing connection reported by KiCad. Copper length is the sum of track centerlines on both layers and excludes via barrels. Both sets used routing seeds 17, 67 and 131 in order. Pass limits and fanout settings varied. All three revised trials shared the same prerouted RF, USB and VBUS-sense connections, the restored J5 and J6 footprint keepouts, and the back-layer RF reserve. The comparison therefore measures placement and routing constraints together.
 
 | Floorplan | Trial | Opens | Vias | Track length (mm) | Width violations |
 |---|---|---:|---:|---:|---:|
@@ -30,5 +30,7 @@ The cleanup pass routed the adjacent U2 reset and VBUS-sense pins together. It k
 Both RF-adjacent module ground pads have a ground via 0.60 mm from the pad center. The two U.FL ground pads each have one 0.80 mm away. KiCad’s saved back-layer fill covers the full length of the feed across a 0.50 mm-wide strip. The front pour clears the U.FL mask opening. J3 pad 4 has a local solid back-layer connection where the thermal relief could only form one spoke.
 
 KiCad reports **one open**, A0 between U1 pad 11 and J3 pad 5. The retained two-layer board has 730 track segments, 91 vias and 1,145.03 mm of track. All ground and power connections are complete. There are zero copper shorts, unassigned tracks, dangling traces, dangling vias, track-width errors or schematic parity differences. No via center falls inside an SMD pad.
+
+A candidate A0 path crossed A5 beneath R16 and violated A2 clearance farther along the back layer. A placement test freed the R16 area and its nearby connections. A0 still had no clear two-layer path through the existing copper, so R16 kept its original position.
 
 The 45 geometric DRC errors match the starting floorplan item for item. They comprise 30 copper-to-edge, five courtyard, four hole-clearance, four pad-clearance and two U.FL solder-mask findings. There are also 155 warnings. The open analog input and existing geometry findings remain visible in KiCad.
