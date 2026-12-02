@@ -106,4 +106,8 @@
   (fp_poly (pts (xy -3.2500 -2.2500) (xy -2.2500 -3.2500) (xy 3.2500 -3.2500) (xy 3.2500 3.2500) (xy -3.2500 3.2500)) (stroke (width 0.1) (type solid)) (fill none) (layer "F.Fab"))
   (fp_text reference "REF**" (at 0.0000 -4.3250 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
   (fp_text value "SiliconLabs_ZGM230S_LGA-48_6.5x6.5mm_P0.5mm" (at 0.0000 4.3250 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step_models/SiliconLabs_ZGM230SB27HGN3_clanker.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0)))
 )
