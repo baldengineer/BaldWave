@@ -2246,6 +2246,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+3.3V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3.3V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3.3V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3.3V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -2665,7 +2804,7 @@
 	)
 	(text "Open-drain outputs pull up to the receiving rail. Ioff isolates either unpowered side."
 		(exclude_from_sim no)
-		(at 88.9 231.14 0)
+		(at 81.28 226.314 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2711,6 +2850,12 @@
 		(uuid "66cd4346-919b-496a-bfe1-4642db83ee51")
 	)
 	(junction
+		(at 93.98 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6f4ce280-86ae-4f09-a46a-6889ec170dcf")
+	)
+	(junction
 		(at 71.12 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2721,6 +2866,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cd66c7bf-14c6-4fa5-a889-94e1a180443a")
+	)
+	(junction
+		(at 256.54 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd0a6d2f-e729-4a9f-ac1a-615ccf05961e")
 	)
 	(no_connect
 		(at 238.76 73.66)
@@ -2918,26 +3069,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 205.74) (xy 91.44 205.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "284e3c36-3912-4fc6-9a18-fbe8e656e5d0")
-	)
-	(wire
-		(pts
-			(xy 320.04 175.26) (xy 340.36 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "288e8b4f-d6e2-4b81-bc35-cc8538e12e0e")
-	)
-	(wire
-		(pts
 			(xy 175.26 60.96) (xy 185.42 60.96)
 		)
 		(stroke
@@ -2958,7 +3089,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 48.26) (xy 254 48.26)
+			(xy 228.6 48.26) (xy 238.76 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3158,6 +3289,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 172.72) (xy 93.98 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "679b36a5-ee33-4331-8ee0-5de329ff7dc8")
+	)
+	(wire
+		(pts
 			(xy 226.06 129.54) (xy 226.06 134.62)
 		)
 		(stroke
@@ -3285,16 +3426,6 @@
 			(type default)
 		)
 		(uuid "96b03355-2054-4d31-aca9-d65deec93d78")
-	)
-	(wire
-		(pts
-			(xy 175.26 38.1) (xy 187.96 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98bea934-bbf2-4275-a8da-4a6cf91d2b9f")
 	)
 	(wire
 		(pts
@@ -3428,6 +3559,16 @@
 	)
 	(wire
 		(pts
+			(xy 256.54 121.92) (xy 256.54 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de6d93eb-8de2-4f75-9c6e-afe106d0b0a1")
+	)
+	(wire
+		(pts
 			(xy 93.98 175.26) (xy 119.38 175.26)
 		)
 		(stroke
@@ -3438,7 +3579,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 205.74) (xy 91.44 210.82)
+			(xy 91.44 209.55) (xy 91.44 210.82)
 		)
 		(stroke
 			(width 0)
@@ -3496,16 +3637,6 @@
 		)
 		(uuid "ff3d5eca-3634-42e4-9e69-17b0371800a6")
 	)
-	(label "USB3V"
-		(at 76.2 205.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2288f792-1dc9-4921-bcbd-060d3362dc6f")
-	)
 	(label "USB_TX"
 		(at 259.08 68.58 180)
 		(effects
@@ -3515,16 +3646,6 @@
 			(justify right bottom)
 		)
 		(uuid "2a6ee915-2523-4194-9a33-31b60344b499")
-	)
-	(label "USB3V"
-		(at 187.96 38.1 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2a9579cf-e18e-4900-b0dc-1bda368828a0")
 	)
 	(label "USB_RX"
 		(at 294.64 198.12 0)
@@ -3566,16 +3687,6 @@
 		)
 		(uuid "a92ac0a4-8171-40d5-9b70-061e7c723d75")
 	)
-	(label "USB3V"
-		(at 340.36 175.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b0d38bff-5c84-4b77-baf8-178764f7c672")
-	)
 	(label "USB_DP"
 		(at 86.36 81.28 0)
 		(effects
@@ -3585,16 +3696,6 @@
 			(justify left bottom)
 		)
 		(uuid "ba27ddc7-ea6d-45d9-8ca5-337647a824a6")
-	)
-	(label "USB3V"
-		(at 256.54 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c5c1dcff-fd00-4e7b-984b-e7e3ec8daeef")
 	)
 	(label "USB_DM"
 		(at 200.66 83.82 0)
@@ -3636,16 +3737,6 @@
 		)
 		(uuid "e1a18cb2-8365-4a77-a596-564477446a95")
 	)
-	(label "USB3V"
-		(at 236.22 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e30f7b9d-83c6-4abd-9561-4dc4d407d6e8")
-	)
 	(label "USB_TX"
 		(at 93.98 198.12 0)
 		(effects
@@ -3655,16 +3746,6 @@
 			(justify left bottom)
 		)
 		(uuid "ea60140c-4384-4ddd-a1c4-95222d169e0b")
-	)
-	(label "USB3V"
-		(at 93.98 175.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fba7c9fe-7383-4fcb-8905-b2fba0879bf4")
 	)
 	(global_label "VBUS"
 		(shape bidirectional)
@@ -3928,6 +4009,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C3020560"
+			(at 45.72 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C3020560.html"
+			(at 45.72 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "B5"
 			(uuid "f4926404-2714-4a61-ac3d-6ee3ac2ebad8")
 		)
@@ -3987,25 +4090,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C3020560"
-			(at 45.72 81.28 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C3020560.html"
-			(at 45.72 81.28 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 226.06 137.16 0)
@@ -4116,6 +4201,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 226.06 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C307331.html"
+			(at 226.06 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "55ab12b6-960b-43ce-94cb-5312274419cb")
 		)
@@ -4130,25 +4237,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C307331"
-			(at 226.06 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C307331.html"
-			(at 226.06 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 233.68 210.82 0)
@@ -4336,6 +4425,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 284.48 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C307331.html"
+			(at 284.48 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8f87c309-b323-41ba-acd8-d34f3bede6f8")
 		)
@@ -4350,25 +4461,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C307331"
-			(at 284.48 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C307331.html"
-			(at 284.48 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 312.42 139.7 0)
@@ -4556,6 +4649,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 91.44 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C307331.html"
+			(at 91.44 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5af3e9ca-b4af-4f69-b0d4-9183de6e4aaf")
 		)
@@ -4570,25 +4685,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C307331"
-			(at 91.44 213.36 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C307331.html"
-			(at 91.44 213.36 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 226.06 139.7 0)
@@ -4661,6 +4758,162 @@
 			(project "BaldWave"
 				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d/22bec5ba-68cc-4d2d-a423-3101b53f3dd1"
 					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 256.54 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3a077b5b-dc4e-404f-aa55-4c2e84079afb")
+		(property "Reference" "#PWR015"
+			(at 256.54 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_3.3V"
+			(at 256.54 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 256.54 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "55ade4e3-7508-46d3-9a4e-1012aff881cf")
+		)
+		(instances
+			(project "BaldWave"
+				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d/22bec5ba-68cc-4d2d-a423-3101b53f3dd1"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 320.04 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3ae4c2a4-ecfd-49e7-9372-23819bc6f76d")
+		(property "Reference" "#PWR019"
+			(at 320.04 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_3.3V"
+			(at 320.04 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 320.04 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 320.04 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 320.04 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6f8ab737-2c84-4a30-ae0c-e4e321749d31")
+		)
+		(instances
+			(project "BaldWave"
+				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d/22bec5ba-68cc-4d2d-a423-3101b53f3dd1"
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -4776,6 +5029,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C1779"
+			(at 256.54 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C1779.html"
+			(at 256.54 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "63283d93-e8bd-4722-a8e9-9e790956f857")
 		)
@@ -4790,25 +5065,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C1779"
-			(at 256.54 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C1779.html"
-			(at 256.54 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 312.42 137.16 0)
@@ -4919,6 +5176,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 312.42 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C307331.html"
+			(at 312.42 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "05d87927-2c86-4860-afc6-d6c621de6487")
 		)
@@ -4933,25 +5212,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C307331"
-			(at 312.42 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C307331.html"
-			(at 312.42 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 93.98 187.96 0)
@@ -5060,6 +5321,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C14675"
+			(at 93.98 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C14675.html"
+			(at 93.98 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3f5aebd7-855c-493d-87f3-f689123f0ffe")
 		)
@@ -5074,25 +5357,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C14675"
-			(at 93.98 187.96 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C14675.html"
-			(at 93.98 187.96 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Interface_USB:CP2102N-Axx-xQFN24")
 		(at 226.06 91.44 0)
@@ -5201,6 +5466,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C969151"
+			(at 226.06 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C969151.html"
+			(at 226.06 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "201f1c5e-b8d6-487a-819a-cb9f57334521")
 		)
@@ -5284,25 +5571,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C969151"
-			(at 226.06 91.44 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C969151.html"
-			(at 226.06 91.44 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 198.12 137.16 0)
@@ -5413,6 +5682,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C1779"
+			(at 198.12 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C1779.html"
+			(at 198.12 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fdaecb0c-19c9-4a15-9cb2-3a5bd2992bee")
 		)
@@ -5427,25 +5718,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C1779"
-			(at 198.12 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C1779.html"
-			(at 198.12 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 162.56 93.98 0)
@@ -5554,6 +5827,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C137715"
+			(at 162.56 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C137715.html"
+			(at 162.56 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c0c82678-8405-4736-9c3e-04eedc95d1ff")
 		)
@@ -5568,25 +5863,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C137715"
-			(at 162.56 93.98 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C137715.html"
-			(at 162.56 93.98 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 241.3 175.26 0)
@@ -5772,6 +6049,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C99782"
+			(at 320.04 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C99782.html"
+			(at 320.04 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "dd7a7fd4-cf22-4b69-9fbd-050b28fd2c39")
 		)
@@ -5786,25 +6085,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C99782"
-			(at 320.04 182.88 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C99782.html"
-			(at 320.04 182.88 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 198.12 139.7 0)
@@ -5990,6 +6271,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C105580"
+			(at 104.14 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C105580.html"
+			(at 104.14 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dbc7a50c-e3b9-4d8d-99ef-e749da9a2ec0")
 		)
@@ -6004,25 +6307,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C105580"
-			(at 104.14 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C105580.html"
-			(at 104.14 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 119.38 208.28 0)
@@ -6208,6 +6493,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C22548"
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C22548.html"
+			(at 175.26 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3f4c2eeb-8cea-46a1-ab53-51817b84b124")
 		)
@@ -6222,25 +6529,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C22548"
-			(at 175.26 48.26 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C22548.html"
-			(at 175.26 48.26 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 162.56 71.12 0)
@@ -6349,6 +6638,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C137768"
+			(at 162.56 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C137768.html"
+			(at 162.56 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c1b9bb44-c861-4290-b558-aa8487efa58b")
 		)
@@ -6363,25 +6674,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C137768"
-			(at 162.56 71.12 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C137768.html"
-			(at 162.56 71.12 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 81.28 50.8 0)
@@ -6490,6 +6783,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C105580"
+			(at 81.28 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C105580.html"
+			(at 81.28 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "432d70d7-bead-4f76-b471-c427aa9065d5")
 		)
@@ -6504,25 +6819,85 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C105580"
-			(at 81.28 50.8 0)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 91.44 209.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "904f98da-f992-404c-9469-36e576ce163f")
+		(property "Reference" "#PWR039"
+			(at 91.44 213.36 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C105580.html"
-			(at 81.28 50.8 0)
-			(hide yes)
+		(property "Value" "USB_3.3V"
+			(at 91.44 204.47 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(property "Footprint" ""
+			(at 91.44 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 91.44 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6865ee45-d167-4d40-86e2-497f0f2b9c4f")
+		)
+		(instances
+			(project "BaldWave"
+				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d/22bec5ba-68cc-4d2d-a423-3101b53f3dd1"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 226.06 119.38 0)
@@ -6787,6 +7162,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 233.68 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C307331.html"
+			(at 233.68 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "be6bff5f-fc03-47af-b740-11aeb9eac2a4")
 		)
@@ -6801,25 +7198,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C307331"
-			(at 233.68 213.36 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C307331.html"
-			(at 233.68 213.36 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 241.3 187.96 0)
@@ -6928,6 +7307,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C14675"
+			(at 241.3 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C14675.html"
+			(at 241.3 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2325abe6-dc2a-4e64-81c0-924d490a86b4")
 		)
@@ -6942,25 +7343,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C14675"
-			(at 241.3 187.96 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C14675.html"
-			(at 241.3 187.96 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 256.54 139.7 0)
@@ -7116,6 +7499,162 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 175.26 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ab8afdbb-bd74-4fae-80d7-1dadc2517faa")
+		(property "Reference" "#PWR08"
+			(at 175.26 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_3.3V"
+			(at 175.26 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.26 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 175.26 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c94aad8a-354f-4850-bea7-d05ce58a27b0")
+		)
+		(instances
+			(project "BaldWave"
+				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d/22bec5ba-68cc-4d2d-a423-3101b53f3dd1"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 93.98 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b71158c5-1be3-4a50-8c1d-2abc7997e7b1")
+		(property "Reference" "#PWR044"
+			(at 93.98 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_3.3V"
+			(at 93.98 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 93.98 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ba1a56da-ec31-4f2e-a346-59045a13b5a2")
+		)
+		(instances
+			(project "BaldWave"
+				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d/22bec5ba-68cc-4d2d-a423-3101b53f3dd1"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
 		(at 109.22 78.74 0)
 		(unit 1)
@@ -7225,6 +7764,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C7519"
+			(at 109.22 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C7519.html"
+			(at 109.22 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "e34d2a39-30ac-4c13-98d2-58b06404368c")
 		)
@@ -7251,25 +7812,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C7519"
-			(at 109.22 78.74 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C7519.html"
-			(at 109.22 78.74 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 165.1 180.34 0)
@@ -7532,6 +8075,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C7829"
+			(at 124.46 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C7829.html"
+			(at 124.46 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7be68ec9-34ff-4959-9c5a-bc864dd56bd0")
 		)
@@ -7555,25 +8120,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C7829"
-			(at 124.46 198.12 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C7829.html"
-			(at 124.46 198.12 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 165.1 182.88 0)
@@ -7682,6 +8229,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C99782"
+			(at 165.1 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C99782.html"
+			(at 165.1 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "aa6e326b-c60e-45e3-b377-43ec1e130608")
 		)
@@ -7696,25 +8265,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C99782"
-			(at 165.1 182.88 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C99782.html"
-			(at 165.1 182.88 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 45.72 111.76 0)
@@ -7871,7 +8422,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 254 48.26 0)
+		(at 238.76 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7879,9 +8430,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "d65ef6f8-73b9-4438-92b8-27d3aa63c024")
 		(property "Reference" "#FLG019"
-			(at 254 46.355 0)
+			(at 238.76 46.355 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7892,17 +8444,18 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 254 44.45 0)
+			(at 241.3 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 254 48.26 0)
+			(at 238.76 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7913,7 +8466,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 48.26 0)
+			(at 238.76 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7924,7 +8477,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 254 48.26 0)
+			(at 238.76 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8131,6 +8684,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C7829"
+			(at 274.32 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C7829.html"
+			(at 274.32 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "25c00c87-c3fe-48a9-be0b-a5aba25a7cc6")
 		)
@@ -8154,25 +8729,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C7829"
-			(at 274.32 198.12 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C7829.html"
-			(at 274.32 198.12 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 269.24 208.28 0)
@@ -8322,6 +8879,84 @@
 			(project "BaldWave"
 				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d/22bec5ba-68cc-4d2d-a423-3101b53f3dd1"
 					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 228.6 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f436ffe8-e6aa-4f21-b69c-fb6c50bd9d11")
+		(property "Reference" "#PWR014"
+			(at 228.6 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_3.3V"
+			(at 228.6 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 228.6 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ad3f7a7c-83e1-4553-b85b-274a8bdadcbe")
+		)
+		(instances
+			(project "BaldWave"
+				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d/22bec5ba-68cc-4d2d-a423-3101b53f3dd1"
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)

@@ -3542,7 +3542,7 @@
 	)
 	(text "Set LFXO load in firmware."
 		(exclude_from_sim no)
-		(at 190.5 200.66 0)
+		(at 221.742 84.328 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3553,7 +3553,7 @@
 	)
 	(text "Pin 1 is nearest the USB end on each row."
 		(exclude_from_sim no)
-		(at 281.94 129.54 0)
+		(at 310.896 63.246 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3564,7 +3564,7 @@
 	)
 	(text "FeatherWing headers"
 		(exclude_from_sim no)
-		(at 276.86 48.26 0)
+		(at 320.548 48.768 0)
 		(effects
 			(font
 				(size 1.6256 1.6256)
@@ -3608,42 +3608,6 @@
 			(justify left bottom)
 		)
 		(uuid "876686d7-983b-464f-b0a3-2c7f665c6c33")
-	)
-	(text "User indicator"
-		(exclude_from_sim no)
-		(at 276.86 162.56 0)
-		(effects
-			(font
-				(size 1.6256 1.6256)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "96a26c8f-5752-496a-81a9-24ac058fb0fc")
-	)
-	(text "Low-frequency clock"
-		(exclude_from_sim no)
-		(at 185.42 170.18 0)
-		(effects
-			(font
-				(size 1.6256 1.6256)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "98b70bf1-9eec-4475-807a-787bea458ce5")
-	)
-	(text "Reset and boot entry"
-		(exclude_from_sim no)
-		(at 91.44 147.32 0)
-		(effects
-			(font
-				(size 1.6256 1.6256)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "a86be6b5-dc6c-4125-a6cb-8b95e0ea32e9")
 	)
 	(text "Mounting holes"
 		(exclude_from_sim no)
@@ -3717,6 +3681,12 @@
 		(uuid "b0b3f380-6f3d-443d-8ac3-a77fa705a14d")
 	)
 	(junction
+		(at 114.3 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4df3112-a0d7-4d0f-aecf-c648ca8bb3ac")
+	)
+	(junction
 		(at 200.66 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3744,7 +3714,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 205.74) (xy 160.02 210.82)
+			(xy 66.04 91.44) (xy 66.04 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3794,7 +3764,7 @@
 	)
 	(wire
 		(pts
-			(xy 345.44 177.8) (xy 345.44 182.88)
+			(xy 236.22 101.6) (xy 236.22 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3831,16 +3801,6 @@
 			(type default)
 		)
 		(uuid "0b8f8e2e-44e5-4842-8084-370c793f122d")
-	)
-	(wire
-		(pts
-			(xy 116.84 162.56) (xy 129.54 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c6b8dad-eb0d-4592-a71a-cf4c368363a4")
 	)
 	(wire
 		(pts
@@ -3884,16 +3844,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 91.44) (xy 157.48 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "146eb472-e77f-47a3-99a3-8d320fdef656")
-	)
-	(wire
-		(pts
 			(xy 187.96 63.5) (xy 205.74 63.5)
 		)
 		(stroke
@@ -3911,16 +3861,6 @@
 			(type default)
 		)
 		(uuid "181ecd24-ec78-4d6c-ba83-75228107bd74")
-	)
-	(wire
-		(pts
-			(xy 193.04 185.42) (xy 213.36 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1872b86d-790c-43e3-9cb1-e107690ef43f")
 	)
 	(wire
 		(pts
@@ -3951,26 +3891,6 @@
 			(type default)
 		)
 		(uuid "23bab3c0-bce2-485c-9198-cf4225da7fc4")
-	)
-	(wire
-		(pts
-			(xy 139.7 68.58) (xy 157.48 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24118b91-99d8-4ab9-89d2-934fe8858e41")
-	)
-	(wire
-		(pts
-			(xy 281.94 177.8) (xy 297.18 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "248dc1ae-5b0a-4600-9a5b-660e9b31fad3")
 	)
 	(wire
 		(pts
@@ -4204,7 +4124,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 101.6) (xy 205.74 101.6)
+			(xy 187.96 101.6) (xy 210.82 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4224,7 +4144,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 198.12) (xy 111.76 205.74)
+			(xy 114.3 83.82) (xy 114.3 91.44)
 		)
 		(stroke
 			(width 0)
@@ -4274,7 +4194,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 185.42) (xy 241.3 185.42)
+			(xy 219.71 88.9) (xy 226.06 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4291,6 +4211,16 @@
 			(type default)
 		)
 		(uuid "75ec5dee-539c-467d-8f12-51e7d6c247ab")
+	)
+	(wire
+		(pts
+			(xy 138.43 68.58) (xy 138.43 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a5174a3-0b71-4e99-9b22-d3eb63b5849c")
 	)
 	(wire
 		(pts
@@ -4374,7 +4304,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 91.44) (xy 205.74 91.44)
+			(xy 187.96 91.44) (xy 226.06 91.44)
 		)
 		(stroke
 			(width 0)
@@ -4394,7 +4324,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 162.56) (xy 144.78 162.56)
+			(xy 71.12 64.77) (xy 66.04 64.77)
 		)
 		(stroke
 			(width 0)
@@ -4434,7 +4364,7 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 177.8) (xy 332.74 177.8)
+			(xy 215.9 101.6) (xy 223.52 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4464,7 +4394,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 88.9) (xy 205.74 88.9)
+			(xy 187.96 88.9) (xy 214.63 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4474,23 +4404,13 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 205.74) (xy 144.78 205.74)
+			(xy 114.3 91.44) (xy 81.28 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "b3d98ead-d406-46f7-adb4-28969636e961")
-	)
-	(wire
-		(pts
-			(xy 96.52 162.56) (xy 96.52 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ba87c0a7-45b8-43f1-9217-ea98ecb30b72")
 	)
 	(wire
 		(pts
@@ -4554,7 +4474,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 71.12) (xy 157.48 71.12)
+			(xy 137.16 71.12) (xy 157.48 71.12)
 		)
 		(stroke
 			(width 0)
@@ -4574,7 +4494,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 205.74) (xy 160.02 205.74)
+			(xy 71.12 91.44) (xy 66.04 91.44)
 		)
 		(stroke
 			(width 0)
@@ -4624,7 +4544,7 @@
 	)
 	(wire
 		(pts
-			(xy 337.82 177.8) (xy 345.44 177.8)
+			(xy 228.6 101.6) (xy 236.22 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4654,7 +4574,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 162.56) (xy 144.78 167.64)
+			(xy 66.04 64.77) (xy 66.04 69.85)
 		)
 		(stroke
 			(width 0)
@@ -4671,6 +4591,16 @@
 			(type default)
 		)
 		(uuid "df8a62da-46d0-402f-8ab6-3adb88f920ce")
+	)
+	(wire
+		(pts
+			(xy 138.43 68.58) (xy 157.48 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3c22986-237f-4bb3-90df-eceee18e2f51")
 	)
 	(wire
 		(pts
@@ -4694,6 +4624,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 91.44) (xy 226.06 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed1abd2e-19ca-4f85-930c-2d8960219bb8")
+	)
+	(wire
+		(pts
 			(xy 187.96 66.04) (xy 205.74 66.04)
 		)
 		(stroke
@@ -4714,7 +4654,17 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 162.56) (xy 111.76 162.56)
+			(xy 114.3 91.44) (xy 157.48 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0893df5-ad37-4362-966d-1c6150395dd9")
+	)
+	(wire
+		(pts
+			(xy 81.28 64.77) (xy 138.43 64.77)
 		)
 		(stroke
 			(width 0)
@@ -4853,12 +4803,12 @@
 		(uuid "1a72d2b9-b3d8-4321-88a9-331afc95d450")
 	)
 	(label "RESETn"
-		(at 96.52 162.56 0)
+		(at 114.3 64.77 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "1caf839a-6058-433d-92f9-4c1f29e74f94")
 	)
@@ -5072,16 +5022,6 @@
 		)
 		(uuid "91df0bb0-fbab-4e64-94a8-e91e1ced3b75")
 	)
-	(label "LFXO_OUT"
-		(at 193.04 185.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9207a293-0a3a-47f4-9227-ad7789be6f9e")
-	)
 	(label "A1"
 		(at 287.02 83.82 0)
 		(effects
@@ -5151,16 +5091,6 @@
 			(justify right bottom)
 		)
 		(uuid "ac65921d-8d67-4b01-b302-55b8d54d9191")
-	)
-	(label "D13"
-		(at 281.94 177.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b25027b2-d8d6-46b0-b3b3-c6ab55b698e2")
 	)
 	(label "AREF"
 		(at 139.7 78.74 0)
@@ -5253,12 +5183,12 @@
 		(uuid "c6d67e54-6488-451b-b835-65f2ec7923c0")
 	)
 	(label "BOOTn"
-		(at 111.76 205.74 0)
+		(at 114.3 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "c8975289-112f-4923-8b4d-84ebf7369cad")
 	)
@@ -5283,7 +5213,7 @@
 		(uuid "d1246f45-e880-4b75-bf83-ec3116a43f0d")
 	)
 	(label "RF_50R"
-		(at 71.12 71.12 0)
+		(at 139.7 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5291,16 +5221,6 @@
 			(justify left bottom)
 		)
 		(uuid "d26b5784-ce9d-440b-981c-64723cd19d9b")
-	)
-	(label "LFXO_IN"
-		(at 241.3 185.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d460c5cb-d034-48a1-8221-f003d5c59450")
 	)
 	(label "LFXO_OUT"
 		(at 205.74 88.9 180)
@@ -5540,7 +5460,8 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 134.62 162.56 0)
+		(at 76.2 64.77 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5550,7 +5471,7 @@
 		(dnp no)
 		(uuid "0869ac86-1316-43c6-a7e8-b10a9bf50c24")
 		(property "Reference" "SW1"
-			(at 135.89 160.02 0)
+			(at 74.93 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5561,7 +5482,7 @@
 			)
 		)
 		(property "Value" "RESET"
-			(at 134.62 164.084 0)
+			(at 76.2 66.294 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5571,7 +5492,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS810"
-			(at 134.62 162.56 0)
+			(at 76.2 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5582,7 +5503,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ckswitches.com/media/1476/pts810.pdf"
-			(at 134.62 162.56 0)
+			(at 76.2 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5593,7 +5514,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 134.62 162.56 0)
+			(at 76.2 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5604,7 +5525,7 @@
 			)
 		)
 		(property "Group" "Boot and reset"
-			(at 134.62 162.56 0)
+			(at 76.2 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5615,7 +5536,7 @@
 			)
 		)
 		(property "MPN" "PTS810SJM250SMTR LFS"
-			(at 134.62 162.56 0)
+			(at 76.2 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5626,7 +5547,7 @@
 			)
 		)
 		(property "Manufacturer" "C&K"
-			(at 134.62 162.56 0)
+			(at 76.2 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5637,7 +5558,29 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=PTS810SJM250SMTR%20LFS"
-			(at 134.62 162.56 0)
+			(at 76.2 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C116501"
+			(at 76.2 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C116501.html"
+			(at 76.2 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5661,25 +5604,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C116501"
-			(at 134.62 162.56 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C116501.html"
-			(at 134.62 162.56 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x16")
 		(at 307.34 88.9 0)
@@ -5788,6 +5713,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C7403711"
+			(at 307.34 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C7403711.html"
+			(at 307.34 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "15"
 			(uuid "cf7dd685-c0a0-422d-9547-6baaac4a9b6f")
 		)
@@ -5844,25 +5791,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C7403711"
-			(at 307.34 88.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C7403711.html"
-			(at 307.34 88.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 53.34 162.56 0)
@@ -6050,6 +5979,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C12891"
+			(at 93.98 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C12891.html"
+			(at 93.98 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ddbe9f1d-08df-4a45-815a-3c78d2caf28c")
 		)
@@ -6064,28 +6015,10 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C12891"
-			(at 93.98 43.18 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C12891.html"
-			(at 93.98 43.18 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
-		(at 345.44 182.88 0)
+		(at 236.22 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6095,7 +6028,7 @@
 		(dnp no)
 		(uuid "340bebab-d2d4-459f-ac26-102a7e00cc25")
 		(property "Reference" "#PWR012"
-			(at 345.44 189.23 0)
+			(at 236.22 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6106,7 +6039,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 345.44 186.69 0)
+			(at 236.22 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6116,7 +6049,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 345.44 182.88 0)
+			(at 236.22 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6127,7 +6060,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 345.44 182.88 0)
+			(at 236.22 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6138,7 +6071,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 345.44 182.88 0)
+			(at 236.22 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6237,147 +6170,6 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 114.3 162.56 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4ff571b0-d564-428a-bac4-e7587404173b")
-		(property "Reference" "R1"
-			(at 111.76 159.51 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R"
-			(at 117.86 159.51 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 114.3 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-07100RL"
-			(at 114.3 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 114.3 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Group" "Boot and reset"
-			(at 114.3 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-07100RL"
-			(at 114.3 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 114.3 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Octo_Link" "https://octopart.com/search?q=RC0603FR-07100RL"
-			(at 114.3 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e9aa40eb-5542-402a-ac3a-c479f92cafc9")
-		)
-		(pin "2"
-			(uuid "f16925b4-4a5c-48a2-ad99-40c1965581b5")
-		)
-		(instances
-			(project "BaldWave"
-				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property "LCSC" "C105588"
-			(at 114.3 162.56 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C105588.html"
-			(at 114.3 162.56 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 124.46 43.18 0)
@@ -6488,6 +6280,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C12891"
+			(at 124.46 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C12891.html"
+			(at 124.46 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bf279c0d-598d-4295-aaac-14b8669c9fc6")
 		)
@@ -6502,28 +6316,10 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C12891"
-			(at 124.46 43.18 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C12891.html"
-			(at 124.46 43.18 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:LED_Small")
-		(at 335.28 177.8 180)
+		(at 226.06 101.6 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6533,7 +6329,7 @@
 		(dnp no)
 		(uuid "6903147b-d01c-4af7-a113-982f92764490")
 		(property "Reference" "D4"
-			(at 336.55 180.975 0)
+			(at 227.33 104.775 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6544,7 +6340,7 @@
 			)
 		)
 		(property "Value" "USER red"
-			(at 339.725 175.26 0)
+			(at 225.425 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6555,7 +6351,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 335.28 177.8 0)
+			(at 226.06 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6566,7 +6362,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
-			(at 335.28 177.8 0)
+			(at 226.06 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6577,7 +6373,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode, small symbol"
-			(at 335.28 177.8 0)
+			(at 226.06 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6588,7 +6384,7 @@
 			)
 		)
 		(property "Group" "User indicator"
-			(at 335.28 177.8 0)
+			(at 226.06 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6599,7 +6395,7 @@
 			)
 		)
 		(property "MPN" "KT-0603R"
-			(at 335.28 177.8 0)
+			(at 226.06 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6610,7 +6406,7 @@
 			)
 		)
 		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 335.28 177.8 0)
+			(at 226.06 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6621,7 +6417,29 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=KT-0603R"
-			(at 335.28 177.8 0)
+			(at 226.06 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2286"
+			(at 226.06 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C2286.html"
+			(at 226.06 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6645,28 +6463,11 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C2286"
-			(at 335.28 177.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C2286.html"
-			(at 335.28 177.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 111.76 193.04 0)
+		(at 114.3 78.74 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6676,7 +6477,7 @@
 		(dnp no)
 		(uuid "72e5f011-6975-4f3c-ad9a-834580e24e78")
 		(property "Reference" "#PWR010"
-			(at 111.76 196.85 0)
+			(at 114.3 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6687,7 +6488,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 111.76 189.484 0)
+			(at 114.3 75.184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6697,7 +6498,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.76 193.04 0)
+			(at 114.3 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6708,7 +6509,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 193.04 0)
+			(at 114.3 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6719,7 +6520,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 111.76 193.04 0)
+			(at 114.3 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6820,7 +6621,8 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 160.02 210.82 0)
+		(at 66.04 96.52 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6830,7 +6632,7 @@
 		(dnp no)
 		(uuid "8335e544-5444-42a9-847a-36a868b5491f")
 		(property "Reference" "#PWR011"
-			(at 160.02 217.17 0)
+			(at 66.04 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6841,7 +6643,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 160.02 214.63 0)
+			(at 66.04 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6851,7 +6653,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 210.82 0)
+			(at 66.04 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6862,7 +6664,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 210.82 0)
+			(at 66.04 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6873,7 +6675,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 160.02 210.82 0)
+			(at 66.04 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6905,25 +6707,28 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "92346e2a-4c57-4f17-a382-b63a8196073b")
 		(property "Reference" "H3"
-			(at 317.5 226.06 0)
+			(at 320.04 229.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "2.54 mm"
-			(at 317.5 227.965 0)
+			(at 320.04 232.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "BaldWave:Feather_MountingHole_2.54mm_NPTH"
@@ -6992,7 +6797,8 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 144.78 167.64 0)
+		(at 66.04 69.85 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7002,7 +6808,7 @@
 		(dnp no)
 		(uuid "9583db32-1317-40bf-95d4-3141690d6b92")
 		(property "Reference" "#PWR009"
-			(at 144.78 173.99 0)
+			(at 66.04 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7013,7 +6819,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 144.78 171.45 0)
+			(at 66.04 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7023,7 +6829,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 167.64 0)
+			(at 66.04 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7034,7 +6840,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 167.64 0)
+			(at 66.04 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7045,7 +6851,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 144.78 167.64 0)
+			(at 66.04 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7154,25 +6960,28 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "9e9c6385-5fa9-42bb-84c8-532df801c9a8")
 		(property "Reference" "H4"
-			(at 355.6 226.06 0)
+			(at 358.14 229.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "2.54 mm"
-			(at 355.6 227.965 0)
+			(at 358.14 232.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "BaldWave:Feather_MountingHole_2.54mm_NPTH"
@@ -7240,85 +7049,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 96.52 182.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a356bb64-c637-43c3-99dd-e031364143ad")
-		(property "Reference" "#PWR008"
-			(at 96.52 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 96.52 186.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3be5d15a-3c2f-49ad-9bbc-47cecd5d80d4")
-		)
-		(instances
-			(project "BaldWave"
-				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
-					(reference "#PWR008")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
-		(at 299.72 177.8 90)
+		(at 213.36 101.6 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7326,9 +7058,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "a71d95ce-7f50-4290-8c7c-f2b0608d5d68")
 		(property "Reference" "R3"
-			(at 297.18 174.75 90)
+			(at 213.36 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7338,7 +7071,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 303.28 174.75 90)
+			(at 213.36 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7348,7 +7081,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 299.72 177.8 0)
+			(at 213.36 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7359,7 +7092,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071KL"
-			(at 299.72 177.8 0)
+			(at 213.36 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7370,7 +7103,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 299.72 177.8 0)
+			(at 213.36 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7381,7 +7114,7 @@
 			)
 		)
 		(property "Group" "User indicator"
-			(at 299.72 177.8 0)
+			(at 213.36 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7392,7 +7125,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-071KL"
-			(at 299.72 177.8 0)
+			(at 213.36 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7403,7 +7136,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 299.72 177.8 0)
+			(at 213.36 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7414,7 +7147,29 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=RC0603FR-071KL"
-			(at 299.72 177.8 0)
+			(at 213.36 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22548"
+			(at 213.36 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C22548.html"
+			(at 213.36 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7438,28 +7193,10 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C22548"
-			(at 299.72 177.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C22548.html"
-			(at 299.72 177.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:Crystal_Small")
-		(at 215.9 185.42 0)
+		(at 217.17 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7467,9 +7204,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "a87603ba-ccca-4a86-944e-2abbae9edd14")
 		(property "Reference" "Y1"
-			(at 215.9 182.88 0)
+			(at 217.17 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7479,7 +7217,7 @@
 			)
 		)
 		(property "Value" "32.768 kHz"
-			(at 215.9 187.96 0)
+			(at 217.17 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7489,7 +7227,7 @@
 			)
 		)
 		(property "Footprint" "Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm"
-			(at 215.9 185.42 0)
+			(at 217.17 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7500,7 +7238,7 @@
 			)
 		)
 		(property "Datasheet" "https://abracon.com/parametric/crystals/ABS07-32.768KHZ-7-T"
-			(at 215.9 185.42 0)
+			(at 217.17 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7511,7 +7249,7 @@
 			)
 		)
 		(property "Description" "Two pin crystal, small symbol"
-			(at 215.9 185.42 0)
+			(at 217.17 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7522,7 +7260,7 @@
 			)
 		)
 		(property "Group" "Clock"
-			(at 215.9 185.42 0)
+			(at 217.17 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7533,7 +7271,7 @@
 			)
 		)
 		(property "MPN" "ABS07-32.768KHZ-7-T"
-			(at 215.9 185.42 0)
+			(at 217.17 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7544,7 +7282,7 @@
 			)
 		)
 		(property "Manufacturer" "Abracon"
-			(at 215.9 185.42 0)
+			(at 217.17 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7555,7 +7293,29 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=ABS07-32.768KHZ-7-T"
-			(at 215.9 185.42 0)
+			(at 217.17 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C276424"
+			(at 217.17 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C276424.html"
+			(at 217.17 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7579,28 +7339,11 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C276424"
-			(at 215.9 185.42 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C276424.html"
-			(at 215.9 185.42 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 149.86 205.74 0)
+		(at 76.2 91.44 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7610,7 +7353,7 @@
 		(dnp no)
 		(uuid "b0d7e557-7989-45ef-b751-3a0860011a46")
 		(property "Reference" "SW2"
-			(at 151.13 203.2 0)
+			(at 74.93 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7621,7 +7364,7 @@
 			)
 		)
 		(property "Value" "BOOT"
-			(at 149.86 207.264 0)
+			(at 76.2 92.964 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7631,7 +7374,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS810"
-			(at 149.86 205.74 0)
+			(at 76.2 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7642,7 +7385,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ckswitches.com/media/1476/pts810.pdf"
-			(at 149.86 205.74 0)
+			(at 76.2 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7653,7 +7396,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 149.86 205.74 0)
+			(at 76.2 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7664,7 +7407,7 @@
 			)
 		)
 		(property "Group" "Boot and reset"
-			(at 149.86 205.74 0)
+			(at 76.2 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7675,7 +7418,7 @@
 			)
 		)
 		(property "MPN" "PTS810SJM250SMTR LFS"
-			(at 149.86 205.74 0)
+			(at 76.2 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7686,7 +7429,7 @@
 			)
 		)
 		(property "Manufacturer" "C&K"
-			(at 149.86 205.74 0)
+			(at 76.2 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7697,7 +7440,29 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=PTS810SJM250SMTR%20LFS"
-			(at 149.86 205.74 0)
+			(at 76.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C116501"
+			(at 76.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C116501.html"
+			(at 76.2 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7721,25 +7486,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C116501"
-			(at 149.86 205.74 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C116501.html"
-			(at 149.86 205.74 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x12")
 		(at 373.38 83.82 0)
@@ -7848,6 +7595,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C7403547"
+			(at 373.38 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C7403547.html"
+			(at 373.38 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5176cc37-31b0-48e8-bdda-66e2884c1a27")
 		)
@@ -7892,28 +7661,11 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C7403547"
-			(at 373.38 83.82 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C7403547.html"
-			(at 373.38 83.82 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 111.76 195.58 0)
+		(at 114.3 81.28 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7923,7 +7675,7 @@
 		(dnp no)
 		(uuid "b74dc699-1543-46a1-aeed-a6e7c83b609c")
 		(property "Reference" "R2"
-			(at 115.82 194.06 0)
+			(at 110.24 79.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7933,7 +7685,7 @@
 			)
 		)
 		(property "Value" "47k"
-			(at 115.82 197.1 0)
+			(at 110.24 82.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7943,7 +7695,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 111.76 195.58 0)
+			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7954,7 +7706,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0747KL"
-			(at 111.76 195.58 0)
+			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7965,7 +7717,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 111.76 195.58 0)
+			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7976,7 +7728,7 @@
 			)
 		)
 		(property "Group" "Boot and reset"
-			(at 111.76 195.58 0)
+			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7987,7 +7739,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-0747KL"
-			(at 111.76 195.58 0)
+			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7998,7 +7750,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 111.76 195.58 0)
+			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8009,7 +7761,29 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=RC0603FR-0747KL"
-			(at 111.76 195.58 0)
+			(at 114.3 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C105579"
+			(at 114.3 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C105579.html"
+			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8033,25 +7807,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C105579"
-			(at 111.76 195.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C105579.html"
-			(at 111.76 195.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 279.4 231.14 0)
@@ -8062,25 +7818,28 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "b7917927-b11a-4207-890c-f5cb75e1c115")
 		(property "Reference" "H2"
-			(at 279.4 226.06 0)
+			(at 281.94 229.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "2.54 mm"
-			(at 279.4 227.965 0)
+			(at 281.94 232.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "BaldWave:Feather_MountingHole_2.54mm_NPTH"
@@ -8234,25 +7993,28 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "c0f8300d-84b8-42d2-90b6-5312489f59cd")
 		(property "Reference" "H1"
-			(at 241.3 226.06 0)
+			(at 243.84 229.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "2.54 mm"
-			(at 241.3 227.965 0)
+			(at 243.84 232.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "BaldWave:Feather_MountingHole_2.54mm_NPTH"
@@ -8398,7 +8160,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 66.04 76.2 0)
+		(at 132.08 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8408,7 +8170,7 @@
 		(dnp no)
 		(uuid "d2ee6be9-fde4-4172-83ce-88ffba1366c2")
 		(property "Reference" "#PWR004"
-			(at 66.04 82.55 0)
+			(at 132.08 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8419,7 +8181,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 66.04 80.01 0)
+			(at 132.08 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8429,7 +8191,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 66.04 76.2 0)
+			(at 132.08 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8440,7 +8202,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 76.2 0)
+			(at 132.08 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8451,7 +8213,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 66.04 76.2 0)
+			(at 132.08 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8571,6 +8333,28 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=ZGM230SB27HGN3"
+			(at 172.72 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C29018375"
+			(at 172.72 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C29018375.html"
 			(at 172.72 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -8733,171 +8517,10 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C29018375"
-			(at 172.72 93.98 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C29018375.html"
-			(at 172.72 93.98 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 96.52 180.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f208e111-8562-4c82-825f-6281ca11ef1f")
-		(property "Reference" "C3"
-			(at 96.774 178.562 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 96.774 182.372 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 96.52 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www1.futureelectronics.com/doc/Samsung%20Electro-Mechanics/CL05B104KB54PNC.pdf"
-			(at 96.52 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 96.52 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Group" "Boot and reset"
-			(at 96.52 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KB54PNC"
-			(at 96.52 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 96.52 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Octo_Link" "https://octopart.com/search?q=CL05B104KB54PNC"
-			(at 96.52 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b5c84572-d146-4312-b9ec-ad560131ec74")
-		)
-		(pin "2"
-			(uuid "8e5e27b7-4c83-4a5d-9a2f-77199cfc27b6")
-		)
-		(instances
-			(project "BaldWave"
-				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
-					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property "LCSC" "C307331"
-			(at 96.52 180.34 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C307331.html"
-			(at 96.52 180.34 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 66.04 71.12 0)
+		(at 132.08 71.12 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -8908,7 +8531,7 @@
 		(dnp no)
 		(uuid "f4a7d62b-66d5-4bbb-bf8a-2a32885314b8")
 		(property "Reference" "J5"
-			(at 65.786 68.072 0)
+			(at 131.826 68.072 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8918,7 +8541,7 @@
 			)
 		)
 		(property "Value" "U.FL"
-			(at 63.119 71.12 90)
+			(at 129.159 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8928,7 +8551,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
-			(at 66.04 71.12 0)
+			(at 132.08 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8939,7 +8562,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.hirose.com/product/p/CL0331-0472-2-80"
-			(at 66.04 71.12 0)
+			(at 132.08 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8950,7 +8573,7 @@
 			)
 		)
 		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 66.04 71.12 0)
+			(at 132.08 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8961,7 +8584,7 @@
 			)
 		)
 		(property "Group" "Radio"
-			(at 66.04 71.12 0)
+			(at 132.08 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8972,7 +8595,7 @@
 			)
 		)
 		(property "MPN" "U.FL-R-SMT-1(80)"
-			(at 66.04 71.12 0)
+			(at 132.08 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8983,7 +8606,7 @@
 			)
 		)
 		(property "Manufacturer" "Hirose Electric"
-			(at 66.04 71.12 0)
+			(at 132.08 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8994,7 +8617,29 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=U.FL-R-SMT-1%2880%29"
-			(at 66.04 71.12 0)
+			(at 132.08 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C88374"
+			(at 132.08 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C88374.html"
+			(at 132.08 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9018,25 +8663,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C88374"
-			(at 66.04 71.12 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C88374.html"
-			(at 66.04 71.12 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector:Conn_ARM_SWD_TagConnect_TC2030-NL")
 		(at 55.88 172.72 0)
