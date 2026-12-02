@@ -2068,16 +2068,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 190.5) (xy 210.82 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0def137e-92c6-440b-b26d-b5d940433419")
-	)
-	(wire
-		(pts
 			(xy 86.36 67.31) (xy 121.92 67.31)
 		)
 		(stroke
@@ -2328,6 +2318,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 190.5) (xy 184.15 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adad41a8-b7c3-43fc-8b77-d6ee147977c8")
+	)
+	(wire
+		(pts
 			(xy 297.18 177.8) (xy 332.74 177.8)
 		)
 		(stroke
@@ -2388,6 +2388,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 190.5) (xy 210.82 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cea52e1a-2c27-464b-b176-d5758970fde4")
+	)
+	(wire
+		(pts
 			(xy 109.22 177.8) (xy 109.22 199.39)
 		)
 		(stroke
@@ -2445,6 +2455,16 @@
 			(type default)
 		)
 		(uuid "fcf22331-6c7f-44b3-b8b8-fbefddf9c0fd")
+	)
+	(label "VSYS_RAW"
+		(at 160.02 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0c0ac78b-2cee-4b4d-9c09-d10f1954efef")
 	)
 	(label "VSYS"
 		(at 226.06 177.8 0)
@@ -4913,6 +4933,140 @@
 			(project "BaldWave"
 				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d/06cf1706-3478-4869-925f-c18be32d8243"
 					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 186.69 190.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e82d5e20-dcae-45a5-bb09-77e288d19c14")
+		(property "Reference" "R17"
+			(at 186.69 194.31 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10R"
+			(at 186.69 196.85 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 186.69 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17415"
+			(at 186.69 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 ohm high-side current shunt at the 3.3 V regulator input."
+			(at 186.69 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17415"
+			(at 186.69 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F100JT5E"
+			(at 186.69 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 186.69 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Octo_Link" "https://octopart.com/search?q=0805W8F100JT5E"
+			(at 186.69 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C17415.html"
+			(at 186.69 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6114602c-c71a-4e74-b0a1-711428fc6773")
+		)
+		(pin "2"
+			(uuid "aef47f69-b1d3-4595-a386-a4f9a64f1f47")
+		)
+		(instances
+			(project "BaldWave"
+				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d/06cf1706-3478-4869-925f-c18be32d8243"
+					(reference "R17")
 					(unit 1)
 				)
 			)
