@@ -23,15 +23,20 @@ Routing classes retain their wider preferred geometries and at least 0.15 mm cle
 
 ### Four-layer routing trials
 
-The three trials in each loop start from the same placement and protected connections. Counts below come from KiCad with the zones refilled. Track length sums copper centerlines on both outer layers and excludes via barrels.
+The three trials in each loop start from the same placement. They share the critical RF and USB routing and vary the routing seed, fanout and additional protected connections. The table records the raw trials before local repairs. KiCad measured each board with the zones refilled. Track length sums copper centerlines on both outer layers and excludes via barrels.
 
 | Loop | Trial | Opens | Vias | Track length (mm) |
 |---|---:|---:|---:|---:|
 | 1 | 1 | 1 | 125 | 995.18 |
 | 1 | 2 | 5 | 114 | 879.80 |
 | 1 | 3 | 3 | 121 | 936.69 |
+| 2 | 1 | 5 | 122 | 865.51 |
+| 2 | 2 | 5 | 122 | 918.10 |
+| 2 | 3 | 5 | 118 | 910.56 |
 
 **Loop 1.** The previous placement gained dedicated ground and +3V3 planes with local via access. Trial 1 connected A0. Moving its AREF via 0.005 mm cleared the inner-layer spacing to the adjacent header hole. At this checkpoint, D1 pad 5 still needed VBUS. The saved board had one continuous filled polygon on each inner layer and the same 15 DRC errors as the four-layer baseline.
+
+**Loop 2.** D1 moved 0.08 mm left and 0.35 mm toward the USB-C VBUS contact. R5 moved 0.25 mm to clear D1. All three raw trials connected D1 and left five other opens. The retained layout reused loop 1’s completed data routing with the new placements. D1 now has a 0.40 mm VBUS branch from J1.A9 and a ground via on the opposite side of the package. Moving the duplicated D− contact’s via and adjusting the adjoining VBUS run cleared the USB breakout. The saved board had zero opens, 127 vias and 998.47 mm of track. Its 15 remaining DRC errors matched the baseline by item.
 
 ## Earlier two-layer study
 
