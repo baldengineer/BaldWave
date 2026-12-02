@@ -8478,9 +8478,9 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "6d1cafb2-0f38-4d2b-84e9-260d054ed1bf")
-		(at 106.15 104.35 -90)
+		(at 109.25 111 180)
 		(property "Reference" "R4"
-			(at 0 -1.43 270)
+			(at 0 -1.43)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "bdab136c-8af3-466d-9e25-6bd9908c7bae")
@@ -8492,7 +8492,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 0 1.43 270)
+			(at 0 1.43)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8505,7 +8505,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-075K1L"
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "99589ba6-ac5c-495f-bd56-17da447d5d8a")
@@ -8516,7 +8516,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 0 0 270)
+			(at 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f1c08ea6-3375-49bb-a6bc-34f98b7ad755")
@@ -8527,7 +8527,7 @@
 			)
 		)
 		(property "Group" "USB connector"
-			(at 0 0 270)
+			(at 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8540,7 +8540,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-075K1L"
-			(at 0 0 270)
+			(at 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8553,7 +8553,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 0 0 270)
+			(at 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8566,7 +8566,7 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=RC0603FR-075K1L"
-			(at 0 0 270)
+			(at 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8579,7 +8579,7 @@
 			)
 		)
 		(property "LCSC" "C105580"
-			(at 0 0 270)
+			(at 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8592,7 +8592,7 @@
 			)
 		)
 		(property "lcsc_link" "https://www.lcsc.com/product-detail/C105580.html"
-			(at 0 0 270)
+			(at 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8658,7 +8658,7 @@
 			(uuid "4b3c55df-02ce-4414-bcce-31c31097c8d0")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "288d4a8b-bf87-417f-9d75-9860c8bd0f20")
@@ -8670,7 +8670,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.9125 0 270)
+			(at -0.9125 0 180)
 			(size 0.975 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8679,7 +8679,7 @@
 			(uuid "51e2a90d-12bc-4b5d-8654-83544b605db6")
 		)
 		(pad "2" smd roundrect
-			(at 0.9125 0 270)
+			(at 0.9125 0 180)
 			(size 0.975 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -9636,9 +9636,9 @@
 	(footprint "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "7e367d7e-ee97-4581-968d-d096c6aa7a27")
-		(at 111.95 108.3 180)
+		(at 110.922 104.956 180)
 		(property "Reference" "J2"
-			(at 0 -5.8 180)
+			(at 0 -5.8)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "a1c9f6bf-01d8-4da3-adf1-11a1ef1d0bf9")
@@ -9650,7 +9650,7 @@
 			)
 		)
 		(property "Value" "LiPo • JST PH"
-			(at 0 5.8 180)
+			(at 0 5.8)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9663,7 +9663,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
-			(at 0 0 180)
+			(at 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "74a20b53-d606-4b13-8911-363715959b9b")
@@ -9674,7 +9674,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 0 0 180)
+			(at 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4fb167c4-4c1d-4e2d-9a74-e826492a191f")
@@ -9685,7 +9685,7 @@
 			)
 		)
 		(property "Group" "LiPo charging"
-			(at 0 0 180)
+			(at 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9698,7 +9698,7 @@
 			)
 		)
 		(property "MPN" "S2B-PH-SM4-TB(LF)(SN)"
-			(at 0 0 180)
+			(at 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9711,7 +9711,7 @@
 			)
 		)
 		(property "Manufacturer" "JST"
-			(at 0 0 180)
+			(at 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9724,7 +9724,7 @@
 			)
 		)
 		(property "Octo_Link" "https://octopart.com/search?q=S2B-PH-SM4-TB%28LF%29%28SN%29"
-			(at 0 0 180)
+			(at 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9737,7 +9737,7 @@
 			)
 		)
 		(property "LCSC" "C295747"
-			(at 0 0 180)
+			(at 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -9750,7 +9750,7 @@
 			)
 		)
 		(property "lcsc_link" "https://www.lcsc.com/product-detail/C295747.html"
-			(at 0 0 180)
+			(at 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -10134,7 +10134,7 @@
 			(uuid "5c3f2709-cf01-4a69-ba5f-b90f0325a00b")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.5 180)
+			(at 0 1.5)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "8f5a072b-c0fe-488d-b76c-12b5dc2657f4")

@@ -47,8 +47,8 @@ With the USB connector on the **left** and the component side up, take the upper
 | Four mounting-hole centers | x = 2.54 and 48.26, y = 2.54 and 20.32 |
 | Corner radius | 2.54 |
 | USB-C, opening toward the left edge | Centerline y = 11.43, shell overhang 1.19 |
-| JST-PH, opening toward the top edge | Centerline x = 11.95, housing mouth 3.90 in from the edge |
+| JST-PH, opening toward the top edge | Centerline x = 10.922, housing mouth 0.556 in from the edge |
 
-The USB-C shell overhang follows the 1.21 mm overhang on Adafruit’s USB Host Feather. The battery socket sits far enough inboard to clear the USB-C and 12-pin header courtyards. Keep the top edge open in front of it for the plug. [Adafruit USB Host PCB](https://github.com/adafruit/Adafruit-Feather-RP2040-USB-Host-PCB/blob/main/Adafruit%20Feather%20RP2040%20USB%20Host.brd)
+The USB-C shell overhang follows the 1.21 mm overhang on Adafruit’s USB Host Feather. The battery socket matches Adafruit’s centerline and mating-face position. Its nominal housing clears the USB-C shell by 0.81 mm and the 12-pin header body by 0.37 mm. The two courtyard overlaps are intentional. The JST mounting pads sit 0.356 mm from the board edge, below the project’s 0.50 mm copper-to-edge rule. [Adafruit USB Host PCB](https://github.com/adafruit/Adafruit-Feather-RP2040-USB-Host-PCB/blob/main/Adafruit%20Feather%20RP2040%20USB%20Host.brd)
 
 The Adafruit reference uses the left battery contact for GND and the right contact for BAT in this view. With the selected KiCad horizontal JST-PH footprint rotated 180°, this corresponds to pad 2 GND and pad 1 BAT. Confirm polarity with a meter at the first power-up. [Adafruit Rev C PCB](https://github.com/adafruit/Adafruit-Feather-M0-Basic-Proto-PCB/blob/master/Adafruit%20Feather%20M0%20Basic%20rev%20C.brd)
