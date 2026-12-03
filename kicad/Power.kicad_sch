@@ -2911,151 +2911,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 259.08 200.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "406ce6a6-3851-4e98-b9f6-f184335d095e")
-		(property "Reference" "R14"
-			(at 263.14 199.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "47.5k"
-			(at 263.14 202.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 259.08 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241009_FOJAN-FRC0402F4752TS_C2930010.pdf"
-			(at 259.08 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 259.08 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Group" "3.3 V regulation"
-			(at 259.08 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "FRC0402F4752TS"
-			(at 259.08 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "FOJAN"
-			(at 259.08 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Octo_Link" "https://octopart.com/search?q=FRC0402F4752TS"
-			(at 259.08 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2930010"
-			(at 259.08 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C2930010.html"
-			(at 259.08 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f1fae59c-fc69-43af-9348-179d92c12066")
-		)
-		(pin "2"
-			(uuid "3e52a93b-88a6-4cbd-ac3f-f6c796082a8c")
-		)
-		(instances
-			(project "BaldWave"
-				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d/06cf1706-3478-4869-925f-c18be32d8243"
-					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Transistor_FET:AO3401A")
 		(at 157.48 177.8 0)
 		(unit 1)
@@ -3583,6 +3438,152 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 210.82 121.92 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6e1d75f4-1144-43a0-a834-45a2e4351a8c")
+		(property "Reference" "R18"
+			(at 210.82 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 210.82 119.38 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 210.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF5101TCE_C25905.pdf"
+			(at 210.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 210.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Group" "USB connector"
+			(at 210.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF5101TCE"
+			(at 210.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 210.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Octo_Link" "https://octopart.com/search?q=0402WGF5101TCE"
+			(at 210.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25905"
+			(at 210.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C25905.html"
+			(at 210.82 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "44cb7696-7b81-41d7-acd6-c1d536625994")
+		)
+		(pin "2"
+			(uuid "b89b797c-cdf7-401c-b7c1-d3274884bf12")
+		)
+		(instances
+			(project "BaldWave"
+				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d/06cf1706-3478-4869-925f-c18be32d8243"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Schottky_Small")
 		(at 129.54 199.39 0)
 		(mirror y)
@@ -3729,8 +3730,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 226.06 189.23 0)
+		(lib_id "Device:R_Small")
+		(at 129.54 182.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3739,9 +3740,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "89a23c23-3826-4701-9a25-8c051d6b278c")
-		(property "Reference" "C14"
-			(at 228.6 187.9662 0)
+		(uuid "8517ec1a-b5d7-4f2b-9585-6e010062bbcf")
+		(property "Reference" "R13"
+			(at 132.08 181.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3751,8 +3752,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
-			(at 228.6 190.5062 0)
+		(property "Value" "10k"
+			(at 132.08 184.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3762,8 +3763,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 226.06 189.23 0)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 129.54 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3773,8 +3774,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
-			(at 226.06 189.23 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+			(at 129.54 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3784,8 +3785,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 226.06 189.23 0)
+		(property "Description" "Resistor, small symbol"
+			(at 129.54 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3795,8 +3796,8 @@
 				)
 			)
 		)
-		(property "Group" "3.3 V regulation"
-			(at 226.06 189.23 0)
+		(property "Group" "LiPo charging"
+			(at 129.54 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3806,8 +3807,8 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A105KB8NNNC"
-			(at 226.06 189.23 0)
+		(property "MPN" "0402WGF1002TCE"
+			(at 129.54 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3817,8 +3818,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 226.06 189.23 0)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 129.54 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3828,8 +3829,8 @@
 				)
 			)
 		)
-		(property "Octo_Link" "https://octopart.com/search?q=CL10A105KB8NNNC"
-			(at 226.06 189.23 0)
+		(property "Octo_Link" "https://octopart.com/search?q=0402WGF1002TCE"
+			(at 129.54 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3839,8 +3840,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
-			(at 226.06 189.23 0)
+		(property "LCSC" "C25744"
+			(at 129.54 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3850,8 +3851,8 @@
 				)
 			)
 		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C15849.html"
-			(at 226.06 189.23 0)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C25744.html"
+			(at 129.54 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3860,17 +3861,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "309b7550-dcda-4381-a558-7514fde201f1")
 		)
 		(pin "2"
-			(uuid "29b8d672-0c1d-4c3f-a048-bd0225a8ccd4")
+			(uuid "7b5861ac-d664-4563-8739-09c9a12e8f90")
+		)
+		(pin "1"
+			(uuid "6467a976-2aeb-4e95-a02b-618f1b30502b")
 		)
 		(instances
 			(project "BaldWave"
 				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d/06cf1706-3478-4869-925f-c18be32d8243"
-					(reference "C14")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -4337,7 +4338,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 129.54 182.88 0)
+		(at 259.08 200.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4346,9 +4347,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9d485bb0-03ca-473c-9e1b-1a1121ffbe05")
-		(property "Reference" "R13"
-			(at 132.08 181.6099 0)
+		(uuid "9a4afe31-f5d8-4888-bf30-228cd0b09b55")
+		(property "Reference" "R14"
+			(at 261.62 199.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4358,8 +4359,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
-			(at 132.08 184.1499 0)
+		(property "Value" "47.5k"
+			(at 261.62 201.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4370,7 +4371,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 129.54 182.88 0)
+			(at 259.08 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4380,8 +4381,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1003TCE_C25741.pdf"
-			(at 129.54 182.88 0)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241009_FOJAN-FRC0402F4752TS_C2930010.pdf"
+			(at 259.08 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4392,7 +4393,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 129.54 182.88 0)
+			(at 259.08 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4402,8 +4403,8 @@
 				)
 			)
 		)
-		(property "Group" "Power selection"
-			(at 129.54 182.88 0)
+		(property "Group" "LiPo charging"
+			(at 259.08 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4413,8 +4414,8 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1003TCE"
-			(at 129.54 182.88 0)
+		(property "MPN" "FRC0402F4752TS"
+			(at 259.08 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4424,8 +4425,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 129.54 182.88 0)
+		(property "Manufacturer" "FOJAN"
+			(at 259.08 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4435,8 +4436,8 @@
 				)
 			)
 		)
-		(property "Octo_Link" "https://octopart.com/search?q=0402WGF1003TCE"
-			(at 129.54 182.88 0)
+		(property "Octo_Link" "https://octopart.com/search?q=FRC0402F4752TS"
+			(at 259.08 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4446,8 +4447,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C25741"
-			(at 129.54 182.88 0)
+		(property "LCSC" "C2930010"
+			(at 259.08 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4457,8 +4458,8 @@
 				)
 			)
 		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C25741.html"
-			(at 129.54 182.88 0)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C2930010.html"
+			(at 259.08 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4469,15 +4470,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "46a33697-dbe6-4621-87e8-f8c98a9251b3")
+			(uuid "1bc8b173-b016-42a2-9ac8-0a1ba6bec41c")
 		)
 		(pin "1"
-			(uuid "1f6971ea-88d5-45be-931d-333a9372c3ec")
+			(uuid "f6345463-3611-45f5-94da-580a052ecc90")
 		)
 		(instances
 			(project "BaldWave"
 				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d/06cf1706-3478-4869-925f-c18be32d8243"
-					(reference "R13")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -4716,8 +4717,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 210.82 121.92 90)
+		(lib_id "Device:C_Small")
+		(at 226.06 189.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4726,29 +4727,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d4a872fe-32f8-4b52-b25f-951021a3937a")
-		(property "Reference" "R12"
-			(at 210.82 116.84 90)
+		(uuid "d88cf70c-6960-4820-bbc5-8f61ad445f23")
+		(property "Reference" "C16"
+			(at 228.6 187.9662 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 210.82 119.38 90)
+		(property "Value" "2.2u"
+			(at 228.6 190.5062 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 210.82 121.92 0)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+			(at 226.06 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4758,8 +4761,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF1001TCE_C11702.pdf"
-			(at 210.82 121.92 0)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108160930_Taiyo-Yuden-TMK105CBJ225KV-F_C386077.pdf"
+			(at 226.06 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4769,8 +4772,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
-			(at 210.82 121.92 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 226.06 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4780,8 +4783,8 @@
 				)
 			)
 		)
-		(property "Group" "LiPo charging"
-			(at 210.82 121.92 0)
+		(property "Group" "3.3 V regulation"
+			(at 226.06 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4791,8 +4794,8 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1001TCE"
-			(at 210.82 121.92 0)
+		(property "MPN" "TMK105CBJ225KV-F"
+			(at 226.06 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4802,8 +4805,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 210.82 121.92 0)
+		(property "Manufacturer" "Taiyo Yuden"
+			(at 226.06 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4813,8 +4816,8 @@
 				)
 			)
 		)
-		(property "Octo_Link" "https://octopart.com/search?q=0402WGF1001TCE"
-			(at 210.82 121.92 0)
+		(property "Octo_Link" "https://octopart.com/search?q=TMK105CBJ225KV-F"
+			(at 226.06 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4824,8 +4827,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C11702"
-			(at 210.82 121.92 0)
+		(property "LCSC" "C386077"
+			(at 226.06 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4835,8 +4838,8 @@
 				)
 			)
 		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C11702.html"
-			(at 210.82 121.92 0)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C386077.html"
+			(at 226.06 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4845,17 +4848,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "bce94a12-defc-4181-800f-140d09e19cdb")
 		)
 		(pin "2"
-			(uuid "f635ad12-86fc-408f-b2c0-965ee6b5318b")
+			(uuid "39d7cd3f-2260-4e32-9e17-40c821192524")
+		)
+		(pin "1"
+			(uuid "29c07e4b-342f-4353-a69d-3eec948a36e5")
 		)
 		(instances
 			(project "BaldWave"
 				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d/06cf1706-3478-4869-925f-c18be32d8243"
-					(reference "R12")
+					(reference "C16")
 					(unit 1)
 				)
 			)

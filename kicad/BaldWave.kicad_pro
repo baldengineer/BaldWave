@@ -70,7 +70,44 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|104832483|119825000|9609f822-faea-4d25-9ec2-e620969e43ed|c2143ca0-f310-49b5-a601-29f0a5b7719d",
+          ""
+        ],
+        [
+          "courtyards_overlap|106477000|106115000|3b7a50ab-a87f-499d-b6a2-6aeeebace6ab|7e367d7e-ee97-4581-968d-d096c6aa7a27",
+          ""
+        ],
+        [
+          "courtyards_overlap|114745000|99861000|0611d998-c0c7-44ab-86ec-27c152df541d|7e367d7e-ee97-4581-968d-d096c6aa7a27",
+          ""
+        ],
+        [
+          "courtyards_overlap|145960473|103006450|0611d998-c0c7-44ab-86ec-27c152df541d|84270884-eedb-4589-84cc-65fe317fcfa0",
+          ""
+        ],
+        [
+          "courtyards_overlap|146224999|121463664|38e86587-f93a-475a-afcd-cca238cc0ad1|c2143ca0-f310-49b5-a601-29f0a5b7719d",
+          ""
+        ],
+        [
+          "hole_clearance|105740000|108380000|24ccb7af-85a1-441f-b8aa-509bbfcf785c|8aa3721d-71f5-47dd-b8af-0ae7b6ac792b",
+          ""
+        ],
+        [
+          "hole_clearance|105740000|108380000|32625d0b-5546-4d61-b465-f9147b33502c|8aa3721d-71f5-47dd-b8af-0ae7b6ac792b",
+          ""
+        ],
+        [
+          "hole_clearance|105740000|114480000|0406cde0-d2b0-4745-a798-0f4405cb6834|8f6e5ac6-b29d-499b-b98f-17b09a703b72",
+          ""
+        ],
+        [
+          "hole_clearance|105740000|114480000|1d9f5323-de20-444a-9138-bf0c6866bd25|8f6e5ac6-b29d-499b-b98f-17b09a703b72",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -723,7 +760,7 @@
         "uuid": "b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
       }
     ],
-    "used_designators": "#PWR8,#PWR14-15,#PWR19,#PWR39,#PWR44",
+    "used_designators": "#PWR8,#PWR14-15,#PWR19,#PWR22,#PWR24-25,#PWR28,#PWR31,#PWR39,#PWR44-45,C7,C9,C11,C16,R6,R12-16,R18",
     "variants": []
   },
   "sheets": [
