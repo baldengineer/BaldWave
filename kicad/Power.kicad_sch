@@ -3227,7 +3227,7 @@
 				)
 			)
 		)
-		(property "Value" "CHG red"
+		(property "Value" "CHG green"
 			(at 180.4035 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3248,7 +3248,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1806151818_Hubei-KENTO-Elec-KT-0603G_C12624.pdf"
 			(at 180.34 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3281,7 +3281,7 @@
 				)
 			)
 		)
-		(property "MPN" "KT-0603R"
+		(property "MPN" "KT-0603G"
 			(at 180.34 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3303,7 +3303,7 @@
 				)
 			)
 		)
-		(property "Octo_Link" "https://octopart.com/search?q=KT-0603R"
+		(property "Octo_Link" "https://octopart.com/search?q=KT-0603G"
 			(at 180.34 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3314,7 +3314,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2286"
+		(property "LCSC" "C12624"
 			(at 180.34 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3325,7 +3325,7 @@
 				)
 			)
 		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C2286.html"
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C12624.html"
 			(at 180.34 121.92 0)
 			(hide yes)
 			(show_name no)
