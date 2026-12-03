@@ -2931,7 +2931,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "47.5k"
 			(at 263.14 202.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2952,7 +2952,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0402WGF1003TCE_C25741.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241009_FOJAN-FRC0402F4752TS_C2930010.pdf"
 			(at 259.08 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -2985,7 +2985,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1003TCE"
+		(property "MPN" "FRC0402F4752TS"
 			(at 259.08 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -2996,7 +2996,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" "FOJAN"
 			(at 259.08 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -3007,7 +3007,7 @@
 				)
 			)
 		)
-		(property "Octo_Link" "https://octopart.com/search?q=0402WGF1003TCE"
+		(property "Octo_Link" "https://octopart.com/search?q=FRC0402F4752TS"
 			(at 259.08 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -3018,7 +3018,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25741"
+		(property "LCSC" "C2930010"
 			(at 259.08 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -3029,7 +3029,7 @@
 				)
 			)
 		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C25741.html"
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C2930010.html"
 			(at 259.08 200.66 0)
 			(hide yes)
 			(show_name no)
