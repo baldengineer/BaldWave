@@ -7982,7 +7982,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 213.36 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7993,7 +7993,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071KL"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF1001TCE_C11702.pdf"
 			(at 213.36 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8026,7 +8026,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "0402WGF1001TCE"
 			(at 213.36 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8037,7 +8037,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 213.36 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8048,7 +8048,7 @@
 				)
 			)
 		)
-		(property "Octo_Link" "https://octopart.com/search?q=RC0603FR-071KL"
+		(property "Octo_Link" "https://octopart.com/search?q=0402WGF1001TCE"
 			(at 213.36 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8059,7 +8059,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22548"
+		(property "LCSC" "C11702"
 			(at 213.36 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8070,7 +8070,7 @@
 				)
 			)
 		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C22548.html"
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C11702.html"
 			(at 213.36 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8586,7 +8586,7 @@
 				)
 			)
 		)
-		(property "Value" "47k"
+		(property "Value" "47.5k"
 			(at 110.24 82.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8596,7 +8596,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
 			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8607,7 +8607,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0747KL"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241009_FOJAN-FRC0402F4752TS_C2930010.pdf"
 			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8640,7 +8640,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0747KL"
+		(property "MPN" "FRC0402F4752TS"
 			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8651,7 +8651,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "FOJAN"
 			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8662,7 +8662,7 @@
 				)
 			)
 		)
-		(property "Octo_Link" "https://octopart.com/search?q=RC0603FR-0747KL"
+		(property "Octo_Link" "https://octopart.com/search?q=FRC0402F4752TS"
 			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8673,7 +8673,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C105579"
+		(property "LCSC" "C2930010"
 			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8684,7 +8684,7 @@
 				)
 			)
 		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C105579.html"
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C2930010.html"
 			(at 114.3 81.28 0)
 			(hide yes)
 			(show_name no)
