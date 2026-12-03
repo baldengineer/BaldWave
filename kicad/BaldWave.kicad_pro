@@ -106,14 +106,6 @@
         [
           "hole_clearance|105740000|114480000|1d9f5323-de20-444a-9138-bf0c6866bd25|8f6e5ac6-b29d-499b-b98f-17b09a703b72",
           ""
-        ],
-        [
-          "solder_mask_bridge|146197500|113160000|51fdd965-09b5-4dd4-8818-6c73ee430a96|87f7a136-0bcb-4e0d-9711-7cc30665c981",
-          "J5 U.FL stock footprint uses a common front solder-mask opening for the RF and shell lands."
-        ],
-        [
-          "solder_mask_bridge|147897500|115040000|51fdd965-09b5-4dd4-8818-6c73ee430a96|87f7a136-0bcb-4e0d-9711-7cc30665c981",
-          "J5 U.FL stock footprint uses a common front solder-mask opening for the RF and shell lands."
         ]
       ],
       "meta": {
