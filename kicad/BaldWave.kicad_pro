@@ -624,6 +624,10 @@
       {
         "netclass": "USB Data",
         "pattern": "/USB serial/USB_DM"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "/ANT_FEED"
       }
     ]
   },

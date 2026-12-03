@@ -1,5 +1,13 @@
 # BaldWave routing study
 
+## Abracon chip antenna
+
+The 65.80 × 22.86 mm board extends 15.00 mm beyond the Feather at the end opposite USB. Rotating Abracon’s layout places its 15.30 mm dimension across the board and its shorter dimension beyond the Wing. The clearance occupies x = 150.80 to 165.80 and y = 100.00 to 115.30 in PCB coordinates. The only copper there is the antenna feed, AE1’s two lands and the 0.50 × 4.00 mm extension of the isolated land. The adjacent strip carries the matching network and stitched ground. [Abracon evaluation board, p. 3](https://abracon.com/datasheets/ACAG1204-915-EVB.pdf#page=3)
+
+The 0.35 mm front-layer feed runs 23.74 mm from U1.3 to L1.1. In1 ground covers its entire width. C17 and L1 start at the evaluation-board values, with C18 open. The different ground-plane geometry calls for tuning and a range check on the assembled board. [Radio and mechanical details](README.md#power-usb-and-radio)
+
+The studies below record earlier board revisions with an external antenna.
+
 ## Probe pads and top-side SWD header
 
 J6 uses the ten-contact Samtec header on the component side. Pin 1 is the 3.3 V reference. TP1 and TP2 are exposed 1 mm square lands on module pins 18 and 24. J5's mating center is at x = 147.0475 mm, halfway between U1's courtyard at 143.295 mm and the right edge at 150.800 mm. Ground is on In1.Cu beneath the 2.8225 mm straight RF feed.

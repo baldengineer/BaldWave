@@ -37,18 +37,19 @@ The four-layer board carries signals on the outer layers, GND on In1 and +3V3 on
 - **USB current budget.** Use a 5 V source rated for the board, Wing and up to 100 mA of charging together. Charging starts whenever VBUS is present. The circuit does not implement the pre-enumeration and suspend power limits of a legacy USB data port. Use a dedicated charging supply for a depleted battery. [MCP73831 data sheet](https://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf) · [Microchip USB charging guide, table 2-2](https://ww1.microchip.com/downloads/en/AppNotes/AN19.7-Application-Note-DS00002950A.pdf)
 - **First programming** uses J6, a ten-contact Samtec `FTSH-105-01-L-DV-TR` SWD header. Power BaldWave separately, connect the J-Link EDU Mini ribbon cable and select `ZGM230SB27HGN` with the SWD interface. Pin 1 senses 3.3 V, pin 2 is SWDIO (PA02), pin 4 is SWCLK (PA01), pin 6 is SWO (PA03) and pin 10 is RESETn. Pins 3 and 5 are ground. Pins 7, 8 and 9 are populated and electrically open. Align the ribbon cable with the pin 1 mark. [SEGGER connector pinout](https://kb.segger.com/9-pin_JTAG/SWD_connector)
 - **Serial bootloader.** The module ships without a bootloader. A board-specific serial bootloader can use PA08 as module TX, PA09 as module RX and PA05 as an active-low entry button sampled at reset. The Feather RX and TX pins remain available to a Wing. [Silicon Labs module data sheet, §§2 and 5](https://www.silabs.com/documents/public/data-sheets/zgm230s-datasheet.pdf) · [Gecko bootloader configuration](https://docs.silabs.com/mcu-bootloader/3.2.1/bootloader-user-guide-gsdk-4/07-configuring-the-gecko-bootloader)
-- **Radio** uses the module’s matched RFIO pad and a 50 Ω feed to a U.FL jack. Use an external antenna covering the Z-Wave channels of the firmware-selected region. The antenna, cable, enclosure and attached Wing form the RF test configuration. [SiP layout guidance, §7](https://www.silabs.com/documents/public/data-sheets/zgm230s-datasheet.pdf)
+- **Radio** uses the Abracon `ACAG1204-915-T` chip antenna for US Z-Wave. The 50 Ω feed from U1 runs to C17 (3.9 pF to ground), then through L1 (4.7 nH) to the antenna. Leave the antenna-side shunt C18 unpopulated. These are Abracon’s evaluation-board starting values. Check the match at 908.42, 912, 916 and 920 MHz with the intended FeatherWing and enclosure installed. The AE1 schematic fields include JLCPCB `C3284804`, Mouser `815-G1204-915-T` and DigiKey cut tape `535-14492-1-ND`. [Abracon layout and matching circuit, p. 3](https://abracon.com/datasheets/ACAG1204-915-EVB.pdf#page=3)
 
 ## Mechanical reference
 
-With the USB connector on the **left** and the component side up, take the upper-left corner of the 50.80 × 22.86 mm outline as (0, 0), x increasing right and y increasing down.
+With the USB connector on the **left** and the component side up, take the upper-left corner of the **65.80 × 22.86 mm** outline as (0, 0), x increasing right and y increasing down. The antenna end extends 15.00 mm beyond the standard 50.80 mm Feather. Keep metal, wiring and the battery clear of the 15.00 × 15.30 mm antenna area beyond the Wing.
 
 | Feature | Position in mm |
 |---|---|
 | 16-position row, starting at RST | (6.35, 21.59) then +2.54 in x |
 | 12-position row, starting at BAT | (16.51, 1.27) then +2.54 in x |
 | Four mounting-hole centers | x = 2.54 and 48.26, y = 2.54 and 20.32 |
-| Corner radius | 2.54 |
+| Corner radius | 2.54 at the USB end, 1.27 at the antenna end |
+| AE1 antenna clearance | x = 50.80 to 65.80, y = 0 to 15.30 |
 | USB-C, opening toward the left edge | Centerline y = 11.43, shell overhang 1.19 |
 | JST-PH, opening toward the top edge | Centerline x = 10.922, housing mouth 0.556 in from the edge |
 
