@@ -3092,7 +3092,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+		(property "Footprint" "BaldWave:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 180.34 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3615,7 +3615,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "BaldWave:D_SOD-123"
 			(at 129.54 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -5109,7 +5109,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal"
+		(property "Footprint" "BaldWave:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal"
 			(at 218.44 76.2 0)
 			(hide yes)
 			(show_name no)
