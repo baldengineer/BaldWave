@@ -620,6 +620,14 @@
       {
         "netclass": "RF",
         "pattern": "/ANT_FEED"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "/CHIP_50R"
+      },
+      {
+        "netclass": "RF",
+        "pattern": "/UFL_50R"
       }
     ]
   },

@@ -1,10 +1,12 @@
 # BaldWave routing study
 
-## Abracon chip antenna
+## Selectable Abracon and U.FL antennas
 
 The 65.80 × 22.86 mm board extends 15.00 mm beyond the Feather at the end opposite USB. Rotating Abracon’s layout places its 15.30 mm dimension across the board and its shorter dimension beyond the Wing. The clearance occupies x = 150.80 to 165.80 and y = 100.00 to 115.30 in PCB coordinates. The only copper there is the antenna feed, AE1’s two lands and the 0.50 × 4.00 mm extension of the isolated land. The adjacent strip carries the matching network and stitched ground. [Abracon evaluation board, p. 3](https://abracon.com/datasheets/ACAG1204-915-EVB.pdf#page=3)
 
-The 0.35 mm front-layer feed runs 23.74 mm from U1.3 to L1.1. In1 ground covers its entire width. C17 and L1 start at the evaluation-board values, with C18 open. The different ground-plane geometry calls for tuning and a range check on the assembled board. [Radio and mechanical details](README.md#power-usb-and-radio)
+The 0.35 mm front-layer feed splits at R20.1, 1.10 mm from R19.1. Fit exactly one 0 Ω link. R19 selects the chip matching network by default. R20 selects J5 directly. From U1.3 the paths measure 23.74 mm to L1.1 and 14.89 mm to J5.1, including the 1.02 mm span between the selected link’s pad centers. In1 ground covers both feeds. C17 and L1 start at the evaluation-board values, with C18 open. Check the match and range on the assembled board. [Radio and mechanical details](README.md#power-usb-and-radio)
+
+J5 uses the KiCad Hirose land pattern with a shared solder-mask opening allowed only within this footprint. The project copy retains the top-layer copper keepout under the jack. Two ground vias flank each shell pad. The plug and coax can exit toward the adjacent long edge.
 
 The studies below record earlier board revisions with an external antenna.
 
