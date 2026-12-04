@@ -2,13 +2,21 @@
 
 ## Selectable Abracon and U.FL antennas
 
-The 65.80 × 22.86 mm board extends 15.00 mm beyond the Feather at the end opposite USB. Rotating Abracon’s layout places its 15.30 mm dimension across the board and its shorter dimension beyond the Wing. The clearance occupies x = 150.80 to 165.80 and y = 100.00 to 115.30 in PCB coordinates. The only copper there is the antenna feed, AE1’s two lands and the 0.50 × 4.00 mm extension of the isolated land. The adjacent strip carries the matching network and stitched ground. [Abracon evaluation board, p. 3](https://abracon.com/datasheets/ACAG1204-915-EVB.pdf#page=3)
+The 60.80 × 22.86 mm board extends 10.00 mm beyond the Feather at the end opposite USB. Abracon’s 15.00 × 15.30 mm antenna clearance occupies x = 145.80 to 160.80 and y = 100.00 to 115.30 in PCB coordinates. The only copper there is the antenna feed, AE1’s two lands and the 0.50 × 4.00 mm extension of the isolated land. The adjacent strip carries the matching network and stitched ground. [Abracon evaluation board, p. 3](https://abracon.com/datasheets/ACAG1204-915-EVB.pdf#page=3)
 
-The front-layer RF feed runs 12.36 mm from U1.3 to the common port U7.5. The chip path runs 10.79 mm from U7.3 to L1.1. The external path runs 2.44 mm from U7.1 to J5.1. Each trace is 0.35 mm wide with a short 0.15 mm section at the switch pad. In1 ground covers the feeds and the switch. R21 pulls PC09 low to select the chip path. A high level selects J5. C17 and L1 start at the evaluation-board values, with C18 open. Check the match and range on the assembled board. [Radio and mechanical details](README.md#power-usb-and-radio)
+The last pad of J4 ends 0.50 mm before the clearance. H2, an unplated hole inside it, takes nonmetallic hardware only. The pad keepout on the inner and back layers has a small opening for the drill. The plane outlines leave the entire area clear. A full-size Wing overlaps 5.00 mm of the clearance and can affect antenna tuning.
+
+The front-layer RF feed runs 13.21 mm from U1.3 to the common port U7.5. The chip path runs 7.48 mm from U7.3 to L1.1. The external path runs straight for 2.32 mm from U7.1 to J5.1. Each trace is 0.35 mm wide with a short 0.15 mm section at the switch pad. In1 ground covers the full width of all three paths. R21 pulls PC09 low to select the chip path. A high level selects J5. C17 and L1 start at the evaluation-board values, with C18 open. Check the match and range on the assembled board. [Radio and mechanical details](README.md#power-usb-and-radio)
 
 U7’s project footprint follows the [package drawing](https://www.omnivision-group.com/files/product/files/file_1615346647940.pdf#page=5). The center ground contact and side terminal share pin 2. The land pattern is derived from the nominal package dimensions and needs first-article inspection. A local via grounds pin 2. C19 bypasses the 3.3 V feed near pin 6. The control trace crosses under the RF feed on B.Cu with In1 ground between them.
 
 J5 uses the KiCad Hirose land pattern with a shared solder-mask opening allowed only within this footprint. The project copy retains the top-layer copper keepout under the jack. Two ground vias flank each shell pad. The plug and coax can exit toward the adjacent long edge.
+
+### Checks on the shorter board
+
+Compared with `cfd3051`, both USB data paths from D1 to U2 shortened by 0.73 mm. The paired diagonals retain their spacing and ground reference. U1 and Y1 moved 2.54 mm toward USB together. J6 moved 2.12 mm in the same direction. Two short SWO segments near J6 use 0.15 mm tracks. The charge LED and its CHG label now sit beside the USB shell.
+
+After refilling the zones, KiCad found zero opens, shorts or schematic parity differences. The four existing U1 corner-pad gaps measure 0.1414 mm against the 0.15 mm rule. The nine existing DRC exclusions are unchanged. The actual courtyard polygons have no new overlaps. Rectangular bounds alone flag D3 at the round H3 courtyard and U5 and C13 at the stepped J2 courtyard.
 
 The studies below record earlier board revisions with an external antenna.
 

@@ -56,7 +56,9 @@ Buy U1 separately for hand installation. It remains in the purchasing BOM with a
 
 ## Mechanical reference
 
-With the USB connector on the **left** and the component side up, take the upper-left corner of the **65.80 × 22.86 mm** outline as (0, 0), x increasing right and y increasing down. The antenna end extends 15.00 mm beyond the standard 50.80 mm Feather. Keep metal, wiring and the battery clear of the 15.00 × 15.30 mm antenna area beyond the Wing.
+With USB on the **left** and the component side up, take the upper-left corner of the **60.80 × 22.86 mm** outline as (0, 0), x increasing right and y increasing down. The antenna end extends 10.00 mm beyond the standard 50.80 mm Feather.
+
+**Use nylon hardware at H2 or leave it empty.** This unplated hole sits inside the antenna clearance. Keep metal fasteners, wiring and the battery out of that area. A full-size FeatherWing overlaps the first 5.00 mm of the clearance. Copper on the Wing can detune the antenna. Check the match and range with the actual Wing installed.
 
 | Feature | Position in mm |
 |---|---|
@@ -64,7 +66,8 @@ With the USB connector on the **left** and the component side up, take the upper
 | 12-position row, starting at BAT | (16.51, 1.27) then +2.54 in x |
 | Four mounting-hole centers | x = 2.54 and 48.26, y = 2.54 and 20.32 |
 | Corner radius | 2.54 at the USB end, 1.27 at the antenna end |
-| AE1 antenna clearance | x = 50.80 to 65.80, y = 0 to 15.30 |
+| AE1 antenna clearance | x = 45.80 to 60.80, y = 0 to 15.30 |
+| H2, nonmetallic hardware only | (48.26, 2.54) |
 | USB-C, opening toward the left edge | Centerline y = 11.43, shell overhang 1.19 |
 | JST-PH, opening toward the top edge | Centerline x = 10.922, housing mouth 0.556 in from the edge |
 
