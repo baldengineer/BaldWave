@@ -1,5 +1,7 @@
 # BaldWave
 
+![Angled view of the assembled BaldWave board with USB-C on the left, Feather header pins underneath, and the 915 MHz chip antenna and U.FL connector on the right](images/baldwave.jpg)
+
 BaldWave is a Feather-format mainboard built around the Silicon Labs **ZGM230SB27HGN3**. The module runs the application and Z-Wave stack. FeatherWings get a dedicated UART, SPI, I²C, six analog inputs and seven digital pins. The USB console uses a separate UART. [Feather specification](https://learn.adafruit.com/adafruit-feather/feather-specification) · [ZGM230S data sheet](https://www.silabs.com/documents/public/data-sheets/zgm230s-datasheet.pdf)
 
 Open the [KiCad project](kicad/BaldWave.kicad_pro) with KiCad 10. The local [radio and headers](design/BaldWave-schematic.png), [USB interface](design/USB-schematic.png), [power circuit](design/Power-schematic.png) and [BOM](design/BaldWave-BOM.csv) are earlier snapshots kept outside Git. [Module pin-to-pad verification](design/ZGM230S-library.md)
