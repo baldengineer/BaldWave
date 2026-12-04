@@ -505,6 +505,191 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "BaldWave:WS7872DE-6"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "WS7872DE-6/TR"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.omnivision-group.com/files/product/files/file_1615346647940.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "WS7872DE-6_0_1"
+				(rectangle
+					(start -7.62 -7.62)
+					(end 7.62 7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 10.16 -3.81 180)
+					(length 2.54)
+					(name "RF1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 3.81 180)
+					(length 2.54)
+					(name "RF2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -3.81 0)
+					(length 2.54)
+					(name "VC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 3.81 0)
+					(length 2.54)
+					(name "ANT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "BaldWave:ZGM230SB27HGN3"
 			(pin_names
 				(offset 1.016)
@@ -4568,6 +4753,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "PC09 low or reset selects AE1. High selects J5 and bypasses the match."
+		(exclude_from_sim no)
+		(at 213.36 191.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "11f6c4f5-36c0-469b-a531-8c063f13bfec")
+	)
 	(text "Set LFXO load in firmware."
 		(exclude_from_sim no)
 		(at 221.742 84.328 0)
@@ -4600,17 +4796,6 @@
 			(justify left bottom)
 		)
 		(uuid "363f0b50-82ec-485b-8449-bdf6b20f3d27")
-	)
-	(text "R19 chip (default)   R20 U.FL"
-		(exclude_from_sim no)
-		(at 83.82 196.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "36e6e351-57cf-4ced-af09-8805422fc5f0")
 	)
 	(text "Prototype probe pads only. Silicon Labs specifies leaving U1 pins 18 and 24 open."
 		(exclude_from_sim no)
@@ -4671,6 +4856,18 @@
 		)
 		(uuid "876686d7-983b-464f-b0a3-2c7f665c6c33")
 	)
+	(text "Antenna selection"
+		(exclude_from_sim no)
+		(at 213.36 147.32 0)
+		(effects
+			(font
+				(size 1.6256 1.6256)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a68cfa5f-3b73-4109-8cfb-26816b0c904c")
+	)
 	(text "Power the target before connecting SWD.\nJ6 pin 1 senses the board’s 3.3 V rail."
 		(exclude_from_sim no)
 		(at 27.94 213.36 0)
@@ -4694,17 +4891,6 @@
 		)
 		(uuid "b01807a2-ce4b-4f22-9874-080e669b7ea9")
 	)
-	(text "Fit one 0R link only."
-		(exclude_from_sim no)
-		(at 83.82 191.77 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b31e94ca-c523-48a8-a808-691413e5f68b")
-	)
 	(text "Hold BOOT during reset to request the configured serial bootloader."
 		(exclude_from_sim no)
 		(at 88.9 218.44 0)
@@ -4716,6 +4902,17 @@
 		)
 		(uuid "b7f83b31-c01e-48f5-bc7b-8fd98aee283b")
 	)
+	(text "Change antennas with the radio idle. Connect the antenna before TX."
+		(exclude_from_sim no)
+		(at 213.36 196.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c9d6b741-11db-41aa-a224-500093711c6d")
+	)
 	(text "C17 and L1 are Abracon EVB starting values. Leave C18 open for tuning."
 		(exclude_from_sim no)
 		(at 124.46 193.04 0)
@@ -4726,18 +4923,6 @@
 			(justify left bottom)
 		)
 		(uuid "d7015c60-cffc-44f3-b19f-ae1385a338bc")
-	)
-	(text "Antenna selection"
-		(exclude_from_sim no)
-		(at 83.82 147.32 0)
-		(effects
-			(font
-				(size 1.6256 1.6256)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "f62d62ad-5b9b-46e4-bbf3-6d169392a475")
 	)
 	(junction
 		(at 124.46 33.02)
@@ -4770,16 +4955,16 @@
 		(uuid "316ae107-e85e-4af3-9cf3-d00f2b30ddad")
 	)
 	(junction
-		(at 97.79 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "36a7934a-8f1f-42d5-ad1c-64fe6715f33c")
-	)
-	(junction
 		(at 200.66 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "42f6aa13-0d7b-4313-aac0-69939b047adb")
+	)
+	(junction
+		(at 251.46 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "658c6642-a403-425c-982f-d8a6369c393a")
 	)
 	(junction
 		(at 139.7 165.1)
@@ -4812,6 +4997,12 @@
 		(uuid "c4df3112-a0d7-4d0f-aecf-c648ca8bb3ac")
 	)
 	(junction
+		(at 228.6 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f1b84357-5b6d-4aef-bc2b-0859c69c516d")
+	)
+	(junction
 		(at 200.66 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4842,10 +5033,6 @@
 		(uuid "c2254656-afad-4411-8325-bdb59e1527fb")
 	)
 	(no_connect
-		(at 187.96 86.36)
-		(uuid "f66a7ff3-e523-4db5-9e41-3a4ee0d2f60e")
-	)
-	(no_connect
 		(at 157.48 104.14)
 		(uuid "fded250a-df3d-4a77-9432-7e5625cbcac6")
 	)
@@ -4868,6 +5055,16 @@
 			(type default)
 		)
 		(uuid "0205e39c-a647-48a8-8e2d-1839bf9a1c94")
+	)
+	(wire
+		(pts
+			(xy 261.62 172.72) (xy 276.86 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02521f29-737e-4a57-a2c6-f8dc7ddb354b")
 	)
 	(wire
 		(pts
@@ -4918,6 +5115,16 @@
 			(type default)
 		)
 		(uuid "09971fe3-1b2e-463e-83d0-832de0d8baad")
+	)
+	(wire
+		(pts
+			(xy 213.36 172.72) (xy 228.6 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09c4a475-17fe-4bd7-b1cb-534cf229f9e2")
 	)
 	(wire
 		(pts
@@ -4991,6 +5198,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 153.67) (xy 251.46 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "140e213c-382a-45d3-8946-c32a770670e0")
+	)
+	(wire
+		(pts
 			(xy 187.96 63.5) (xy 205.74 63.5)
 		)
 		(stroke
@@ -5061,6 +5278,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 172.72) (xy 228.6 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a0dff40-c924-4513-bf4a-2d712d418152")
+	)
+	(wire
+		(pts
 			(xy 187.96 78.74) (xy 205.74 78.74)
 		)
 		(stroke
@@ -5101,6 +5328,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 179.07) (xy 251.46 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34c2113b-5538-4eb9-9721-e9766a981be2")
+	)
+	(wire
+		(pts
 			(xy 139.7 116.84) (xy 157.48 116.84)
 		)
 		(stroke
@@ -5128,16 +5365,6 @@
 			(type default)
 		)
 		(uuid "3b5515a9-4882-43ec-9c3d-6c4631fee725")
-	)
-	(wire
-		(pts
-			(xy 97.79 165.1) (xy 104.14 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3baf6d0b-a502-4d0e-8872-199c4a7a713b")
 	)
 	(wire
 		(pts
@@ -5311,6 +5538,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 180.34) (xy 228.6 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b075163-63cf-498f-aeee-3fad632cd691")
+	)
+	(wire
+		(pts
 			(xy 67.31 177.8) (xy 76.2 177.8)
 		)
 		(stroke
@@ -5361,6 +5598,16 @@
 	)
 	(wire
 		(pts
+			(xy 281.94 177.8) (xy 281.94 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "726db398-e9ec-4372-9e79-ec323c7259ed")
+	)
+	(wire
+		(pts
 			(xy 219.71 88.9) (xy 226.06 88.9)
 		)
 		(stroke
@@ -5381,6 +5628,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 86.36) (xy 205.74 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78e59a4b-d0e1-4dd2-8f41-ec93352fe29d")
+	)
+	(wire
+		(pts
 			(xy 138.43 68.58) (xy 138.43 64.77)
 		)
 		(stroke
@@ -5388,6 +5645,16 @@
 			(type default)
 		)
 		(uuid "7a5174a3-0b71-4e99-9b22-d3eb63b5849c")
+	)
+	(wire
+		(pts
+			(xy 251.46 153.67) (xy 281.94 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a8872a4-45a9-44d9-9041-d17b55786c92")
 	)
 	(wire
 		(pts
@@ -5468,16 +5735,6 @@
 			(type default)
 		)
 		(uuid "878a27e9-2ec0-41b4-8d38-eac715a5863e")
-	)
-	(wire
-		(pts
-			(xy 97.79 165.1) (xy 97.79 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87c7afc2-fe38-4f51-b447-e266f782826a")
 	)
 	(wire
 		(pts
@@ -5571,16 +5828,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 165.1) (xy 97.79 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9aaea57c-2c22-44ea-a035-2ea8c61df527")
-	)
-	(wire
-		(pts
 			(xy 139.7 83.82) (xy 157.48 83.82)
 		)
 		(stroke
@@ -5671,13 +5918,13 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 179.07) (xy 104.14 179.07)
+			(xy 261.62 165.1) (xy 276.86 165.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b7bf9831-f921-4432-9a4a-44e1e08bbf55")
+		(uuid "b7aa6416-1923-435a-b683-22a92e54e7bc")
 	)
 	(wire
 		(pts
@@ -5831,6 +6078,26 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 165.1) (xy 241.3 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d86f99c6-8afb-4ae2-b669-c489ef54297b")
+	)
+	(wire
+		(pts
+			(xy 124.46 165.1) (xy 139.7 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d873c452-d6a0-4056-9c6f-5b79864b4d50")
+	)
+	(wire
+		(pts
 			(xy 139.7 177.8) (xy 139.7 182.88)
 		)
 		(stroke
@@ -5901,16 +6168,6 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 179.07) (xy 119.38 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e254bbd5-5f06-4039-a71b-f578d7c2b9f3")
-	)
-	(wire
-		(pts
 			(xy 138.43 68.58) (xy 157.48 68.58)
 		)
 		(stroke
@@ -5918,6 +6175,16 @@
 			(type default)
 		)
 		(uuid "e3c22986-237f-4bb3-90df-eceee18e2f51")
+	)
+	(wire
+		(pts
+			(xy 228.6 172.72) (xy 241.3 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e41d5fec-cbd6-4a93-8476-7458c2a4418f")
 	)
 	(wire
 		(pts
@@ -5968,16 +6235,6 @@
 			(type default)
 		)
 		(uuid "f0893df5-ad37-4362-966d-1c6150395dd9")
-	)
-	(wire
-		(pts
-			(xy 109.22 165.1) (xy 139.7 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2a10740-b312-4fb7-a734-7a7050003ae7")
 	)
 	(wire
 		(pts
@@ -6129,6 +6386,16 @@
 		)
 		(uuid "16c66fec-22e2-4ae1-a845-4574db994795")
 	)
+	(label "RF_50R"
+		(at 213.36 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "188ec1f9-7af0-488d-899e-780850c1e224")
+	)
 	(label "D5"
 		(at 205.74 83.82 180)
 		(effects
@@ -6179,6 +6446,16 @@
 		)
 		(uuid "262f288a-60cd-43a4-bc66-b41bd5fadc6c")
 	)
+	(label "CHIP_50R"
+		(at 124.46 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2946ab70-3192-4f7a-a06a-444cc4f99437")
+	)
 	(label "LFXO_IN"
 		(at 205.74 91.44 180)
 		(effects
@@ -6208,6 +6485,16 @@
 			(justify right bottom)
 		)
 		(uuid "3c4889f0-0699-4333-bcbb-72cbff5f2e15")
+	)
+	(label "ANT_EXT"
+		(at 213.36 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "482d60e4-e531-406f-9827-0a58de59cb9f")
 	)
 	(label "D10"
 		(at 205.74 63.5 180)
@@ -6278,16 +6565,6 @@
 			(justify left bottom)
 		)
 		(uuid "64533d4c-47f2-47d1-9f50-d63cf660285d")
-	)
-	(label "UFL_50R"
-		(at 109.22 179.07 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "64933a17-ecfb-4f9a-9f90-6d7abe7e51e8")
 	)
 	(label "ANT_FEED"
 		(at 167.64 165.1 0)
@@ -6459,6 +6736,16 @@
 		)
 		(uuid "ac65921d-8d67-4b01-b302-55b8d54d9191")
 	)
+	(label "UFL_50R"
+		(at 261.62 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3731954-2f52-4980-a78e-b94f7647c02d")
+	)
 	(label "AREF"
 		(at 139.7 78.74 0)
 		(effects
@@ -6549,16 +6836,6 @@
 		)
 		(uuid "c395f40a-103f-4e43-b5fe-3a8fda96c332")
 	)
-	(label "RF_50R"
-		(at 83.82 165.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c51996af-4e25-4bc1-895c-bf2bc0309e76")
-	)
 	(label "SCK"
 		(at 205.74 66.04 180)
 		(effects
@@ -6639,16 +6916,6 @@
 		)
 		(uuid "e0d71e70-8efd-4262-9e1b-658ed90f7615")
 	)
-	(label "CHIP_50R"
-		(at 124.46 165.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e178ad3e-0805-408c-bcea-96568a227372")
-	)
 	(label "RX"
 		(at 287.02 104.14 0)
 		(effects
@@ -6669,6 +6936,16 @@
 		)
 		(uuid "e43d3c96-ae09-4230-8146-61b62954a3d3")
 	)
+	(label "ANT_EXT"
+		(at 205.74 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e860ccbe-22d7-48e3-9798-ac54f7bb16c4")
+	)
 	(label "D9"
 		(at 353.06 88.9 0)
 		(effects
@@ -6688,6 +6965,16 @@
 			(justify left bottom)
 		)
 		(uuid "fd54ce96-ead8-4c03-a38a-6e568ba99a64")
+	)
+	(label "CHIP_50R"
+		(at 276.86 165.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ffd1cac3-a40f-43f6-bf04-25b4385f2db6")
 	)
 	(global_label "FEATHER_EN"
 		(shape bidirectional)
@@ -7677,151 +7964,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 106.68 165.1 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3ae84f06-3838-4e97-be76-f19d91e0032e")
-		(property "Reference" "R19"
-			(at 106.68 158.75 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 106.68 161.29 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 106.68 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17168.pdf"
-			(at 106.68 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 106.68 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Group" "Radio"
-			(at 106.68 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17168"
-			(at 106.68 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF0000TCE"
-			(at 106.68 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 106.68 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Octo_Link" "https://octopart.com/search?q=0402WGF0000TCE"
-			(at 106.68 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C17168.html"
-			(at 106.68 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "cb0af3a2-8cfe-4a7d-8d56-7e61ee583a2b")
-		)
-		(pin "1"
-			(uuid "b79c3b4d-57de-4705-b8b0-58d0eeb5e01a")
-		)
-		(instances
-			(project "BaldWave"
-				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
-					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 167.64 182.88 0)
 		(unit 1)
@@ -7899,8 +8041,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_Coaxial")
-		(at 124.46 179.07 0)
+		(lib_id "power:GND")
+		(at 251.46 182.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7908,29 +8050,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4183a744-ed60-4cf5-ad7c-4dfd52b66d73")
-		(property "Reference" "J5"
-			(at 130.81 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "U.FL"
-			(at 130.81 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "BaldWave:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
-			(at 124.46 179.07 0)
+		(uuid "48e613d6-8f3a-4148-ba7a-957c8eb9a735")
+		(property "Reference" "#PWR092"
+			(at 251.46 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7940,8 +8062,18 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.hirose.com/product/p/CL0331-0472-2-80"
-			(at 124.46 179.07 0)
+		(property "Value" "GND"
+			(at 251.46 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7951,8 +8083,8 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 124.46 179.07 0)
+		(property "Datasheet" ""
+			(at 251.46 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7962,8 +8094,8 @@
 				)
 			)
 		)
-		(property "Group" "Radio"
-			(at 124.46 179.07 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 251.46 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7972,72 +8104,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "LCSC" "C88374"
-			(at 124.46 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "U.FL-R-SMT-1(80)"
-			(at 124.46 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Hirose Electric"
-			(at 124.46 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Octo_Link" "https://octopart.com/search?q=U.FL-R-SMT-1%2880%29"
-			(at 124.46 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C88374.html"
-			(at 124.46 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "09706d74-6f60-413c-a3b2-42757b5a9518")
 		)
 		(pin "1"
-			(uuid "ad75ef5b-42f7-44d4-84b5-5a7f841f0ee1")
+			(uuid "109a0035-8039-4d82-ae41-2854efacd875")
 		)
 		(instances
 			(project "BaldWave"
 				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
-					(reference "J5")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -8115,6 +8189,83 @@
 			(project "BaldWave"
 				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
 					(reference "#PWR007")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 281.94 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b4987f0-56e3-453d-94fa-617b1011410f")
+		(property "Reference" "#PWR091"
+			(at 281.94 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 281.94 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 281.94 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 281.94 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 281.94 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8da9da27-016e-44ab-85ac-31097cb8404f")
+		)
+		(instances
+			(project "BaldWave"
+				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -8783,6 +8934,153 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 281.94 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "84f8ce3e-a297-4a27-8540-ffb9d8255c7a")
+		(property "Reference" "C19"
+			(at 288.29 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100 pF"
+			(at 288.29 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 281.94 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1546.pdf"
+			(at 281.94 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 281.94 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Group" "Radio"
+			(at 281.94 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1546"
+			(at 281.94 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402CG101J500NT"
+			(at 281.94 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Fenghua"
+			(at 281.94 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Octo_Link" "https://octopart.com/search?q=0402CG101J500NT"
+			(at 281.94 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C1546.html"
+			(at 281.94 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "85a9a964-6a59-4e3e-acf0-4731d84e46ed")
+		)
+		(pin "1"
+			(uuid "8ec65c86-72c3-41d7-a079-b9f2799e3641")
+		)
+		(instances
+			(project "BaldWave"
+				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
+					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 317.5 231.14 0)
 		(unit 1)
@@ -9036,83 +9334,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 124.46 184.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9a4b5412-2d3d-4915-9796-4c68353247d2")
-		(property "Reference" "#PWR090"
-			(at 124.46 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 124.46 187.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 124.46 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 124.46 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "15fb1d19-bcbf-4bda-ae20-cd35ed39e2a6")
-		)
-		(instances
-			(project "BaldWave"
-				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
-					(reference "#PWR090")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 355.6 231.14 0)
 		(unit 1)
@@ -9211,38 +9432,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 106.68 179.07 90)
+		(lib_id "power:+3V3")
+		(at 251.46 153.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
-		(uuid "a4b415bd-6daa-4273-8c01-703058ee6834")
-		(property "Reference" "R20"
-			(at 106.68 172.72 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 106.68 175.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 106.68 179.07 0)
+		(dnp no)
+		(uuid "a1cf6608-cf34-4dfa-ba7d-30cd99f3401e")
+		(property "Reference" "#PWR090"
+			(at 251.46 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9252,8 +9453,18 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C17168.pdf"
-			(at 106.68 179.07 0)
+		(property "Value" "+3V3"
+			(at 251.46 150.114 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9263,8 +9474,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
-			(at 106.68 179.07 0)
+		(property "Datasheet" ""
+			(at 251.46 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9274,8 +9485,8 @@
 				)
 			)
 		)
-		(property "Group" "Radio"
-			(at 106.68 179.07 0)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 251.46 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9284,72 +9495,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "LCSC" "C17168"
-			(at 106.68 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF0000TCE"
-			(at 106.68 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 106.68 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Octo_Link" "https://octopart.com/search?q=0402WGF0000TCE"
-			(at 106.68 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc_link" "https://www.lcsc.com/product-detail/C17168.html"
-			(at 106.68 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "06d7e810-2a0b-4ab9-a879-947b10629959")
 		)
 		(pin "1"
-			(uuid "ac13a386-8ee7-4c41-a429-55df439d8345")
+			(uuid "dd24eca0-2009-45ed-8cb6-5a5d319dc62d")
 		)
 		(instances
 			(project "BaldWave"
 				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
-					(reference "R20")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -9752,6 +9905,228 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 281.94 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac23480d-a466-495b-87b7-91f5744f3ce1")
+		(property "Reference" "#PWR093"
+			(at 281.94 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 281.94 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 281.94 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 281.94 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 281.94 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e2bf51ec-3536-452c-997d-52aeb4924573")
+		)
+		(instances
+			(project "BaldWave"
+				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
+					(reference "#PWR093")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 228.6 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b03aeb75-903f-4666-a96d-1eec28dbbdb6")
+		(property "Reference" "R21"
+			(at 234.95 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47.5k"
+			(at 234.95 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 228.6 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241009_FOJAN-FRC0402F4752TS_C2930010.pdf"
+			(at 228.6 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 228.6 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Group" "Radio"
+			(at 228.6 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2930010"
+			(at 228.6 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FRC0402F4752TS"
+			(at 228.6 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FOJAN"
+			(at 228.6 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Octo_Link" "https://octopart.com/search?q=FRC0402F4752TS"
+			(at 228.6 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C2930010.html"
+			(at 228.6 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f3e71af3-46a8-4d5f-b661-af6aa8bc521e")
+		)
+		(pin "2"
+			(uuid "acf0b307-9df5-48e4-8f97-27da81754ab5")
+		)
+		(instances
+			(project "BaldWave"
+				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 76.2 91.44 0)
 		(mirror y)
@@ -9893,6 +10268,151 @@
 			(project "BaldWave"
 				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
 					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 281.94 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b17f8525-f67a-43ce-a8ad-b1ba684af85a")
+		(property "Reference" "J5"
+			(at 288.29 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "U.FL"
+			(at 288.29 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BaldWave:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+			(at 281.94 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.hirose.com/product/p/CL0331-0472-2-80"
+			(at 281.94 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 281.94 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Group" "Radio"
+			(at 281.94 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C88374"
+			(at 281.94 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "U.FL-R-SMT-1(80)"
+			(at 281.94 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Hirose Electric"
+			(at 281.94 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Octo_Link" "https://octopart.com/search?q=U.FL-R-SMT-1%2880%29"
+			(at 281.94 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C88374.html"
+			(at 281.94 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe0376ac-5653-4d17-a915-595980d3e4d0")
+		)
+		(pin "2"
+			(uuid "d8671c02-ca80-4e90-826e-fa206535a8e5")
+		)
+		(instances
+			(project "BaldWave"
+				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -10204,6 +10724,83 @@
 			(project "BaldWave"
 				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
 					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 228.6 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b62ff591-d720-402b-9424-c786f1483e79")
+		(property "Reference" "#PWR094"
+			(at 228.6 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 228.6 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 228.6 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b8e67ab6-ade9-4837-b7eb-56af012ee978")
+		)
+		(instances
+			(project "BaldWave"
+				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -10623,6 +11220,163 @@
 			(project "BaldWave"
 				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
 					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BaldWave:WS7872DE-6")
+		(at 251.46 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c5372584-959f-4031-8e57-a04b3bc1494c")
+		(property "Reference" "U7"
+			(at 239.5 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS7872DE-6/TR"
+			(at 239.5 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BaldWave:WS7872DE-6"
+			(at 251.46 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.omnivision-group.com/files/product/files/file_1615346647940.pdf"
+			(at 251.46 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3.3 V SPDT RF switch. VC low selects RF2 (chip). VC high selects RF1 (U.FL)."
+			(at 251.46 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Group" "Radio"
+			(at 251.46 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2939864"
+			(at 251.46 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "WS7872DE-6/TR"
+			(at 251.46 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Will Semiconductor"
+			(at 251.46 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Octo_Link" "https://octopart.com/search?q=WS7872DE-6%2FTR"
+			(at 251.46 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc_link" "https://www.lcsc.com/product-detail/C2939864.html"
+			(at 251.46 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0d5cba4-0f63-4e27-a7f1-39f69c813507")
+		)
+		(pin "4"
+			(uuid "33100f62-1df7-4131-9914-0227c2c39337")
+		)
+		(pin "5"
+			(uuid "6fda1578-9f0a-47ee-9c3e-cc267eeeef71")
+		)
+		(pin "6"
+			(uuid "0dca67e5-383d-4399-b43d-7a95a91d0cf0")
+		)
+		(pin "3"
+			(uuid "ceb86dc6-2182-4ede-aa9a-4bbb52b8c99d")
+		)
+		(pin "2"
+			(uuid "05e0e1e7-2afc-4340-b819-df4cfbabc45d")
+		)
+		(instances
+			(project "BaldWave"
+				(path "/b7ee63e9-226f-4d8e-bbd9-689f2729ec9d"
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -11070,6 +11824,17 @@
 			)
 		)
 		(property "lcsc_link" "https://www.lcsc.com/product-detail/C29018375.html"
+			(at 172.72 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hand install. JLC pre-reflow solder on U1 pads only."
 			(at 172.72 93.98 0)
 			(hide yes)
 			(show_name no)

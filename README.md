@@ -37,14 +37,20 @@ The four-layer board carries signals on the outer layers, GND on In1 and +3V3 on
 - **USB current budget.** Use a 5 V source rated for the board, Wing and up to 100 mA of charging together. Charging starts whenever VBUS is present. The circuit does not implement the pre-enumeration and suspend power limits of a legacy USB data port. Use a dedicated charging supply for a depleted battery. [MCP73831 data sheet](https://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf) · [Microchip USB charging guide, table 2-2](https://ww1.microchip.com/downloads/en/AppNotes/AN19.7-Application-Note-DS00002950A.pdf)
 - **First programming** uses J6, a ten-contact Samtec `FTSH-105-01-L-DV-TR` SWD header. Power BaldWave separately, connect the J-Link EDU Mini ribbon cable and select `ZGM230SB27HGN` with the SWD interface. Pin 1 senses 3.3 V, pin 2 is SWDIO (PA02), pin 4 is SWCLK (PA01), pin 6 is SWO (PA03) and pin 10 is RESETn. Pins 3 and 5 are ground. Pins 7, 8 and 9 are populated and electrically open. Align the ribbon cable with the pin 1 mark. [SEGGER connector pinout](https://kb.segger.com/9-pin_JTAG/SWD_connector)
 - **Serial bootloader.** The module ships without a bootloader. A board-specific serial bootloader can use PA08 as module TX, PA09 as module RX and PA05 as an active-low entry button sampled at reset. The Feather RX and TX pins remain available to a Wing. [Silicon Labs module data sheet, §§2 and 5](https://www.silabs.com/documents/public/data-sheets/zgm230s-datasheet.pdf) · [Gecko bootloader configuration](https://docs.silabs.com/mcu-bootloader/3.2.1/bootloader-user-guide-gsdk-4/07-configuring-the-gecko-bootloader)
-- **Radio** has two antenna paths. Fit exactly one 0402 zero-ohm link. The default assembly includes both AE1 and J5. To change paths, disconnect USB and the battery, then move the link. Connect the selected antenna before transmitting.
+- **Radio** uses U7, a [Will Semiconductor WS7872DE-6/TR](https://www.omnivision-group.com/files/product/files/file_1615346647940.pdf#page=4) SPDT RF switch. U1 drives `ANT_EXT` on PC09 (pad 43). R21 pulls the control low at reset. Change paths only while the radio is idle. Cable insertion does not change the selection.
 
-| Antenna | R19 (`CHIP`) | R20 (`EXT`) |
+| PC09 | U7 path | Antenna |
 |---|---|---|
-| Abracon ACAG1204-915-T, US Z-Wave (default) | 0 Ω | Open |
-| 50 Ω external antenna on J5 (U.FL) | Open | 0 Ω |
+| Low or high impedance (default) | ANT to RF2 | Abracon ACAG1204-915-T, US Z-Wave |
+| High | ANT to RF1 | 50 Ω external antenna on J5 (U.FL) |
 
-R19 feeds C17 (3.9 pF to ground), then L1 (4.7 nH in series) and AE1. Leave C18 open for tuning. These are [Abracon’s evaluation-board starting values](https://abracon.com/datasheets/ACAG1204-915-EVB.pdf#page=3). AE1’s schematic fields include JLCPCB `C3284804`, Mouser `815-G1204-915-T` and DigiKey cut tape `535-14492-1-ND`. R20 bypasses the chip matching network. Route the coax off the long edge beside J5 and away from AE1. Check match and range on both paths at 908.42, 912, 916 and 920 MHz with the intended FeatherWing and enclosure installed.
+RF2 feeds C17 (3.9 pF to ground), then L1 (4.7 nH in series) and AE1. Leave C18 open for tuning. These are [Abracon’s evaluation-board starting values](https://abracon.com/datasheets/ACAG1204-915-EVB.pdf#page=3). AE1’s schematic fields include JLCPCB `C3284804`, Mouser `815-G1204-915-T` and DigiKey cut tape `535-14492-1-ND`. RF1 bypasses the matching network. Attach a suitable antenna before selecting J5 and transmitting. Route the coax off the long edge beside J5 and away from AE1. Check match and range on both paths at 908.42, 912, 916 and 920 MHz with the intended FeatherWing and enclosure installed.
+
+## JLCPCB Standard assembly
+
+Fit U7 ([C2939864](https://jlcpcb.com/partdetail/C2939864)), its 100 pF supply bypass C19 and the 47.5 kΩ pull-down R21. Check U7’s pin 1 against the silkscreen dot in the placement preview. Leave C18 unpopulated.
+
+Buy U1 separately for hand installation. It remains in the purchasing BOM with an `Assembly` note and is excluded from KiCad position files. Remove U1 from JLC’s parts-to-place BOM. Request pre-reflow solder on all 48 U1 pads and confirm the stencil preview with JLC before approval. The front paste artwork retains 48 individual openings. Paste artwork alone does not order this service. Supply the U1 location separately if requested.
 
 ## Mechanical reference
 
