@@ -4,11 +4,11 @@
 
 BaldWave is a Feather-format mainboard built around the Silicon Labs **ZGM230SB27HGN3**. The module runs the application and Z-Wave stack. FeatherWings get a dedicated UART, SPI, I²C, six analog inputs and seven digital pins. The USB console uses a separate UART. [Feather specification](https://learn.adafruit.com/adafruit-feather/feather-specification) · [ZGM230S data sheet](https://www.silabs.com/documents/public/data-sheets/zgm230s-datasheet.pdf)
 
-Open the [KiCad project](kicad/BaldWave.kicad_pro) with KiCad 10. The local [radio and headers](design/BaldWave-schematic.png), [USB interface](design/USB-schematic.png), [power circuit](design/Power-schematic.png) and [BOM](design/BaldWave-BOM.csv) are earlier snapshots kept outside Git. [Module pin-to-pad verification](design/ZGM230S-library.md)
+Open the [KiCad project](kicad/BaldWave.kicad_pro) with KiCad 10. It includes the [PCB layout](kicad/BaldWave.kicad_pcb) and three schematic sheets covering the [radio and headers](kicad/BaldWave.kicad_sch), [USB interface](kicad/USB.kicad_sch) and [power circuit](kicad/Power.kicad_sch).
 
 ## Feather header assignments
 
-Component side facing you, USB at the top. Pad numbers in parentheses are **ZGM230S package pads**. The four-row offset between the headers is intentional. GPIO uses the board's nominal 3.3 V rail. Fit female or stacking headers on top to receive a FeatherWing with male pins. The BOM's straight male strips suit breadboard mounting with the pins pointing down. [Pinout drawing](design/Feather-pinout.svg) · [Adafruit mechanical reference](https://github.com/adafruit/Adafruit-Feather-M0-Basic-Proto-PCB/blob/master/Adafruit%20Feather%20M0%20Basic%20rev%20C.brd)
+Component side facing you, USB at the top. Pad numbers in parentheses are **ZGM230S package pads**. The four-row offset between the headers is intentional. GPIO uses the board's nominal 3.3 V rail. Fit female or stacking headers on top to receive a FeatherWing with male pins. The BOM's straight male strips suit breadboard mounting with the pins pointing down. [Adafruit mechanical reference](https://github.com/adafruit/Adafruit-Feather-M0-Basic-Proto-PCB/blob/master/Adafruit%20Feather%20M0%20Basic%20rev%20C.brd)
 
 | Long header | Module or board function | Short header | Module or board function |
 |---|---|---|---|
@@ -33,7 +33,7 @@ A0 and A1 also expose the two main VDAC outputs. AREF is the external IADC refer
 
 ## Power, USB and radio
 
-The four-layer board carries signals on the outer layers, GND on In1 and +3V3 on In2. [Stackup, JLCPCB design rules and routing trials](routing-study.md)
+The four-layer board uses JLCPCB’s nominal 1.6 mm JLC04161H-7628 stackup. The outer layers carry signals, In1 is the ground plane and In2 distributes power.
 
 - **Power** comes from 5 V USB-C or a protected single-cell 4.2 V LiPo with Adafruit JST-PH polarity. The charge target is 100 mA. USB supplies the system while charging, allowing the charger to sense battery current independently of the Wing load. Pull EN low to turn off the regulated board and Wing rail. BAT and USB remain accessible on the header. The LDO output follows the cell below regulation as the battery discharges.
 - **USB current budget.** Use a 5 V source rated for the board, Wing and up to 100 mA of charging together. Charging starts whenever VBUS is present. The circuit does not implement the pre-enumeration and suspend power limits of a legacy USB data port. Use a dedicated charging supply for a depleted battery. [MCP73831 data sheet](https://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf) · [Microchip USB charging guide, table 2-2](https://ww1.microchip.com/downloads/en/AppNotes/AN19.7-Application-Note-DS00002950A.pdf)
